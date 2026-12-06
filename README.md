@@ -30,7 +30,7 @@
 
 # About Me
 
-I'm a cybersecurity professional with 9+ years of experience supporting Department of Defense and federal cybersecurity operations. My experience includes monitoring security events, investigating suspicious activity, supporting incident response, and documenting findings for technical teams and leadership.
+I'm a cybersecurity professional with 9+ years supporting DoD and federal operations. I focus on security monitoring, threat hunting, incident response, and clear reporting for analysts and leadership.
 
 My background includes:
 
@@ -41,28 +41,30 @@ My background includes:
 - 🔐 Microsoft Entra ID, identity and access management, role-based access control, and Zero Trust architecture
 - 📋 NIST Risk Management Framework, DISA STIG governance, vulnerability management, and continuous monitoring
 
-I enjoy building cybersecurity projects that connect security operations, cloud engineering, automation, and risk management. I focus on documenting the architecture, investigation process, evidence, and lessons learned so the work can be reviewed and repeated.
+I document architecture, evidence, and decisions so others can review and repeat the work.
 
-My AI-assisted threat-hunting workflow combines Microsoft Foundry, Microsoft Sentinel, Microsoft Defender XDR, Kusto Query Language, STIX 2.1, YARA, and human-reviewed investigation guidance. The project includes a documented [RemcosRAT VBS/PowerShell analysis workflow](https://github.com/jbanday808/ai-threat-hunt-agent-foundry/blob/main/agent-knowledge/malware/remcosrat-vbs-loader.md), imported threat intelligence, behavioral watchlists, KQL hunting queries, a custom YARA rule, and evidence-based documentation.
+My AI-assisted threat-hunting workflow uses Microsoft Foundry, Sentinel, Defender XDR, KQL, STIX 2.1, and YARA. The [RemcosRAT VBS/PowerShell analysis workflow](https://github.com/jbanday808/ai-threat-hunt-agent-foundry/blob/main/agent-knowledge/malware/remcosrat-vbs-loader.md) includes IOC import, behavioral watchlists, KQL hunts, and human review.
 
-My malware-analysis portfolio also includes documented, isolated-lab investigations of RemcosRAT, Agent Tesla, GootLoader, Lumma Stealer, and Turla Neuron / DarkNeuron. The work combines static and dynamic analysis, reverse engineering, network evidence, detection content, ATT&CK mapping, and incident reporting. I distinguish observed behavior from inferred capabilities and unverified investigation leads.
+My isolated-lab case studies cover RemcosRAT, Agent Tesla, GootLoader, Lumma Stealer, and Turla Neuron / DarkNeuron. They document static and dynamic analysis, network evidence, detections, ATT&CK mapping, and incident reporting. Observed behavior is separate from inferred capability.
 
-I also built a RHEL 10 Elastic Security home lab with Elastic Agent, Elastic Defend, Logstash, Elasticsearch, and Kibana. The lab covers endpoint process activity, authentication monitoring, Logstash performance dashboards, and ES|QL investigations supported by documented evidence.
+My RHEL 10 Elastic Security lab uses Elastic Agent, Elastic Defend, Logstash, Elasticsearch, and Kibana to monitor process activity, authentication, and pipeline health.
 
-I'm developing a RHEL 10.2 Splunk threat-hunting lab using a three-VM design with Windows and Linux monitoring, Sysmon, Splunk Universal Forwarder, and Red Hat Identity Management. The repository now focuses on practical hunts: SPL and MITRE ATT&CK examples, syslog and endpoint checks, AWS and Azure identity hunt guides, optional Kali and Arkime network analysis, and a plain-language Trellix consultant presentation. I published [TraceVector](https://tracevector.jamesbanday.chatgpt.site/), a workspace with ten synthetic guided investigations, browser-local evidence and detection drafts, and links to ten real-lab follow-up guides. Live telemetry, secure LDAP, and optional sensor deployment still require separate validation.
+My three-VM RHEL 10.2 Splunk lab covers Windows and Linux telemetry, SPL hunts, and cloud identity. [TraceVector](https://tracevector.jamesbanday.chatgpt.site/) pairs ten synthetic investigations with ten lab follow-up guides. Live telemetry, secure LDAP, and sensor deployment require separate validation.
 
-My goal is to combine practical investigation, clear communication, and continuous learning to improve security monitoring and support effective incident response.
+My goal is to make investigations repeatable and their findings clear.
 
 ---
 
-# Recent Threat-Hunting Work (November 2026)
+# Recent Threat-Hunting Work (November–December 2026)
 
-- **TraceVector:** Published version 9 of the access-limited threat-hunting workspace. Its ten synthetic investigations now link to ten guides for checking the same questions against real lab evidence. Working notes stay in the current browser, with export and import for private backups.
-- **Hunt evidence:** Added practical syslog investigations, endpoint acceptance checks, Splunk event-time and arrival checks, ATT&CK search controls, and optional AWS and Microsoft Entra identity hunt examples.
-- **Customer communication:** Added a plain-language guide to the Cyber Threat Hunter/Consultant role, a Trellix customer presentation, and worksheets for explaining a proposed hunt without claiming a product deployment or customer result.
+- **[APT29 / Midnight Blizzard](https://github.com/jbanday808/apt-threat-hunting-public):** Published a public-source hunt report, annotated KQL/SPL, Defender and Sentinel walkthroughs, ATT&CK mapping, and a seven-phase response playbook. The report documents adding 18 published Poisoned Source indicators to Sentinel without claiming a local sighting or compromise.
+
+- **TraceVector:** Released version 9 with ten synthetic investigations and ten lab follow-up guides. Notes stay in the browser and can be exported for private backup.
+- **Hunt evidence:** Added syslog, endpoint acceptance, Splunk timestamp, ATT&CK, and optional AWS and Entra identity guides.
+- **Customer communication:** Added a Trellix role guide, presentation, and worksheets for explaining hunts without claiming a deployment or customer outcome.
 - **Repository delivery:** Merged 66 focused pull requests ([#46](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting/pull/46) through [#111](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting/pull/111)) to improve the threat-hunting project.
 
-The guided scenarios and worked controls use synthetic records. Live Splunk collection, alerts, optional network sensing, and host assessments need separate acceptance evidence.
+Examples use synthetic records. Live collection, alerting, and sensor coverage require separate validation.
 
 ---
 
@@ -259,13 +261,14 @@ The guided scenarios and worked controls use synthetic records. Live Splunk coll
 
 | Project | Description |
 |---|---|
-| 🔍 **[RHEL 10.2 Splunk Threat Hunting Lab / TraceVector (WIP)](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting)** | Three-VM Splunk lab with syslog and endpoint checks, ATT&CK and optional cloud hunt examples, a published TraceVector training workspace, and a plain-language Trellix consultant guide. The guided records are synthetic; live lab validation remains in progress. |
-| 🔎 **RHEL 10 Elastic Security Engineering Home Lab** | Two RHEL 10 virtual machines with Elastic Agent, Elastic Defend, and Logstash; Elastic Cloud and Kibana dashboards for process activity, authentication monitoring, and Logstash performance, supported by ES\|QL queries and documented screenshots. |
-| 🛡️ **Microsoft Zero Trust, RMF & DISA STIG Architecture** | Executive-focused security architecture combining Zero Trust, NIST RMF, DISA STIG governance, risk reporting, incident response, and continuous monitoring. |
-| 🤖 **[AI-Powered Threat Detection Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform)** | Malware-analysis and threat-detection portfolio covering RemcosRAT, Agent Tesla, GootLoader, Lumma Stealer, and Turla Neuron / DarkNeuron, with documented lab evidence, YARA and Sigma content, SPL hunting references, ATT&CK mapping, and incident reports. |
-| ☁️ **Enterprise Multi-Cloud CI/CD Platform** | GitHub Actions, Docker, Terraform, OpenID Connect authentication, AWS CodePipeline, Infrastructure as Code, and automated deployments across AWS and Azure. |
-| 🤖 **GitHub AI Agent** | AI-powered GitHub workflow automation with governance, human approvals, CI/CD integration, and security validation. |
-| 🧠 **AI Threat Hunt Agent with Microsoft Foundry and Sentinel** | AI-assisted SOC and threat-hunting platform integrating Microsoft Foundry, Microsoft Sentinel, Microsoft Defender XDR, KQL, STIX 2.1, YARA, behavioral watchlists, malware-analysis knowledge, and human-reviewed investigation workflows. |
+| 🔍 **[APT29 / Midnight Blizzard Threat Hunting](https://github.com/jbanday808/apt-threat-hunting-public)** | Public-source report, KQL/SPL, Defender and Sentinel guides, ATT&CK mapping, and incident response. |
+| 🔍 **[RHEL 10.2 Splunk Threat Hunting Lab / TraceVector (WIP)](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting)** | Three-VM lab with syslog and endpoint checks, ATT&CK and cloud hunt guides, TraceVector, and Trellix briefing practice. Live validation is separate. |
+| 🔎 **RHEL 10 Elastic Security Engineering Home Lab** | Two-VM lab with Elastic Agent, Elastic Defend, Logstash, Kibana dashboards, and ES\|QL. |
+| 🛡️ **Microsoft Zero Trust, RMF & DISA STIG Architecture** | Zero Trust architecture with NIST RMF, DISA STIGs, risk reporting, and continuous monitoring. |
+| 🤖 **[AI-Powered Threat Detection Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform)** | Five isolated-lab malware studies with YARA, Sigma, SPL, ATT&CK mapping, and incident reports. |
+| ☁️ **Enterprise Multi-Cloud CI/CD Platform** | GitHub Actions, Docker, Terraform, OIDC, and AWS CodePipeline for AWS and Azure deployments. |
+| 🤖 **GitHub AI Agent** | GitHub workflow automation with human approvals and CI/CD security checks. |
+| 🧠 **AI Threat Hunt Agent with Microsoft Foundry and Sentinel** | Foundry, Sentinel, Defender XDR, KQL, STIX, and YARA with human-reviewed investigation workflows. |
 | 🚀 **Enterprise OpenShift DevSecOps Platform** | OpenShift Pipelines, static and dynamic application security testing, Trivy, GitOps, Kubernetes security, and Python automation. |
 | 🎯 **Enterprise Threat Hunting Platform** | MITRE ATT&CK, Sigma, YARA, threat intelligence, detection engineering, Splunk hunting, and repeatable SOC investigation workflows. |
 | ☸️ **Enterprise Amazon EKS Security Platform** | Amazon EKS, Falco, Infrastructure as Code, Kubernetes runtime security, threat detection, and continuous monitoring. |
@@ -275,7 +278,7 @@ The guided scenarios and worked controls use synthetic records. Live Splunk coll
 
 # Featured Project: AI Threat Hunt Agent with Microsoft Foundry and Sentinel
 
-This project demonstrates how AI can support Security Operations Center analysts while preserving human control over investigation and incident decisions.
+This project shows how AI can support SOC analysts while keeping investigation and incident decisions under human control.
 
 The platform combines:
 
@@ -304,13 +307,13 @@ The platform combines:
 - Documented evidence boundaries to avoid unsupported compromise claims
 - Maintained human analyst review before containment or escalation
 
-The project separates static-analysis findings, imported intelligence, behavioral clues, and confirmed security activity. A YARA match, imported indicator, or KQL result is treated as an investigation lead rather than automatic proof of compromise.
+The project distinguishes static findings, imported intelligence, and observed activity. No single indicator or rule match proves compromise.
 
 ---
 
 # Featured Project: Malware Analysis and Detection Engineering
 
-My case studies document authorized, isolated-lab work and keep observed behavior separate from capability analysis and threat-intelligence context.
+These authorized, isolated-lab studies distinguish observed behavior from inferred capabilities.
 
 - **[RemcosRAT](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/remcos)** — Static and dynamic investigation, network evidence, detection content, and incident reporting. A separate **[HTA / CyberChef case](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/remcos-hta-cyberchef)** documents defensive decoding, behavioral evidence, remediation, and follow-up checks.
 - **[Agent Tesla](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/agenttesla)** — Documented network investigation using Zeek, Suricata, YARA, Splunk examples, and an incident report. Possible exfiltration remains an investigation finding to assess in context.
@@ -318,7 +321,7 @@ My case studies document authorized, isolated-lab work and keep observed behavio
 - **[Lumma Stealer](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/lumma-stealer)** — IDA Pro function and import review, YARA validation, Defender remediation evidence, and reusable investigation reports. Identified capabilities do not establish successful credential theft.
 - **[Turla Neuron / DarkNeuron](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/turla-neuron)** — .NET reverse engineering with dnSpy, controlled service-persistence analysis, YARA and Sigma content, hunting hypotheses, a SOAR playbook requiring human approval before containment or remediation, and documented cleanup verification. The isolated run did not show external C2 or production impact; public attribution remains background context.
 
-These studies demonstrate analysis and documentation work. They do not establish a production intrusion or independently validate every inferred capability.
+The studies do not establish a production intrusion or confirm every inferred capability.
 
 [Browse the malware-analysis case studies](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies)
 
@@ -326,7 +329,7 @@ These studies demonstrate analysis and documentation work. They do not establish
 
 # Featured Project: RHEL 10 Elastic Security Engineering Home Lab
 
-This hands-on lab uses two RHEL 10 virtual machines to demonstrate endpoint and server monitoring with Elastic Agent, Elastic Defend, and Logstash, with investigation and visualization in Elastic Cloud and Kibana.
+Two RHEL 10 VMs use Elastic Agent, Elastic Defend, and Logstash for monitoring, with Elastic Cloud and Kibana for investigation.
 
 - Monitors endpoint process activity, authentication events, and Logstash health and performance
 - Includes three Kibana monitoring dashboards and reusable ES|QL queries
@@ -339,24 +342,24 @@ This hands-on lab uses two RHEL 10 virtual machines to demonstrate endpoint and 
 
 # Featured Project: RHEL 10.2 Splunk Threat Hunting Lab (Work in Progress)
 
-I'm developing a three-VM Splunk Enterprise lab on VMware Workstation Pro to practice Windows and Linux monitoring, threat hunting, and secure identity integration. The documented roles are:
+This three-VM Splunk Enterprise lab on VMware Workstation Pro covers Windows and Linux monitoring, hunting, and identity integration:
 
 - **RHEL-SPLUNK01** — RHEL 10.2 Splunk Enterprise server for indexing, searches, and dashboards
 - **WINHUNT01** — Windows 11 endpoint with Sysmon, Windows event logs, PowerShell logging, and Splunk Universal Forwarder
 - **RHEL-IDM01** — Red Hat IdM directory server for DNS and identity integration
 
-The repository includes a 52-step lab guide, six Splunk indexes, 13 starter SPL searches, and reusable hunt and reporting material. Recent additions focus on:
+The repo includes a 52-step guide, six indexes, 13 starter SPL searches, and these investigation workflows:
 
-- **Linux and syslog:** Local rsyslog collection examples, harmless message checks, SSH and sudo investigations, log-rotation continuity, and event-time versus arrival-time review.
-- **Windows evidence:** Acceptance guides for Sysmon process and network events, PowerShell script blocks, Windows sign-ins, and source freshness. Each separates source collection from a proven hunt result.
-- **MITRE ATT&CK:** Hunting searches and synthetic matching and nonmatching controls for process, identity, persistence, SSH, and timeline questions. Technique mappings are investigation context, not proof of an attacker.
-- **Cloud identity:** Optional AWS account and IAM permission-change hunts, plus Microsoft Entra sign-in and role-change hunts. Cloud log collection to this Splunk lab has not been validated.
-- **Network analysis:** Optional Kali, Wireshark/TShark, Zeek, Suricata, and Arkime guides with synthetic captures and passive investigation examples. Live capture and sensor acceptance remain pending.
-- **TraceVector:** The [published workspace](https://tracevector.jamesbanday.chatgpt.site/) has nine views, ten synthetic guided hunts, browser-local notes and backup, and links to ten guides for later validation against observed lab activity. Access is limited to the owner's workspace.
-- **Trellix consultant practice:** A 56-slide customer presentation, plain-language role guide, hunt-evaluation worksheet, and product-claim review. These materials do not establish Trellix employment, a product integration, or a customer engagement.
-- **Investigation handoff:** Hunt plans, evidence records, detection drafts, stakeholder briefings, and report templates for explaining findings and uncertainty.
+- **Linux and syslog:** rsyslog collection, SSH and sudo activity, log rotation, and event-time vs. arrival-time checks.
+- **Windows evidence:** Sysmon, PowerShell, sign-ins, and source freshness. Collection checks are separate from hunt results.
+- **MITRE ATT&CK:** SPL examples and synthetic controls for process, identity, persistence, SSH, and timeline analysis.
+- **Cloud identity:** AWS IAM and Entra sign-in and role-change guides. Live cloud ingestion is unverified.
+- **Network analysis:** Kali, Wireshark/TShark, Zeek, Suricata, and Arkime use synthetic captures. Live capture is unverified.
+- **TraceVector:** The [published workspace](https://tracevector.jamesbanday.chatgpt.site/) has ten synthetic hunts, browser-local notes and backups, and ten lab follow-up guides. Access is limited to the owner’s workspace.
+- **Trellix consultant practice:** A 56-slide customer briefing, role guide, hunt worksheet, and product-claim review. These are practice materials, not a deployment or customer engagement.
+- **Investigation handoff:** Hunt plans, evidence records, detections, briefings, and report templates.
 
-The repository records source checks and synthetic or offline exercises. Live Splunk event collection, Windows forwarding, secure LDAP, Arkime deployment, alerts, and STIG assessments require separate validation.
+The repo documents offline checks. Live collection, Windows forwarding, secure LDAP, Arkime, alerting, and STIG assessments still require validation.
 
 [Project repository](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting) · [TraceVector workspace](https://tracevector.jamesbanday.chatgpt.site/) · [TraceVector source and screenshots](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting/tree/main/website/tracevector-lab) · [Ten real-lab follow-up guides](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting/blob/main/docs/network-defense/tracevector-hunts/README.md)
 
@@ -370,6 +373,7 @@ The repository records source checks and synthetic or offline exercises. Live Sp
 
 | Repository | Link |
 |---|---|
+| APT29 / Midnight Blizzard Threat Hunting | https://github.com/jbanday808/apt-threat-hunting-public |
 | RHEL 10.2 Splunk Threat Hunting Lab (WIP) | https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting |
 | RHEL 10 Elastic Security Engineering Home Lab | https://github.com/jbanday808/elastic-security-engineering-rhel10 |
 | Microsoft Zero Trust, RMF & DISA STIG Architecture | https://github.com/jbanday808/microsoft-zero-trust-rmf |
@@ -444,7 +448,7 @@ I'm interested in opportunities involving:
 
 # Professional Focus
 
-I am especially interested in roles where I can combine hands-on security operations with detection improvement, threat hunting, incident response, cloud security, and analyst development.
+I’m interested in roles that combine SOC work, threat hunting, detection engineering, incident response, cloud security, and analyst development.
 
 My approach emphasizes:
 
