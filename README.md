@@ -57,6 +57,8 @@ My goal is to make investigations repeatable and their findings clear.
 
 # Recent Threat-Hunting Work (November–December 2026)
 
+- **[njRAT static analysis and threat hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/labs/njrat-incident-response):** Inspected a Windows sample in Kali without running it, tested a sample-derived YARA rule, and searched retained Windows lab logs in Splunk. No exact indicator matches were found in the reviewed process-start or DNS records.
+
 - **[APT29 / Midnight Blizzard](https://github.com/jbanday808/apt-threat-hunting-public):** Published a public-source hunt report, annotated KQL/SPL, Defender and Sentinel walkthroughs, ATT&CK mapping, and a seven-phase response playbook. The report documents adding 18 published Poisoned Source indicators to Sentinel without claiming a local sighting or compromise.
 
 - **TraceVector:** Released version 9 with ten synthetic investigations and ten lab follow-up guides. Notes stay in the browser and can be exported for private backup.
@@ -64,7 +66,7 @@ My goal is to make investigations repeatable and their findings clear.
 - **Customer communication:** Added a Trellix role guide, presentation, and worksheets for explaining hunts without claiming a deployment or customer outcome.
 - **Repository delivery:** Merged 66 focused pull requests ([#46](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting/pull/46) through [#111](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting/pull/111)) to improve the threat-hunting project.
 
-Examples use synthetic records. Live collection, alerting, and sensor coverage require separate validation.
+TraceVector uses synthetic records. The njRAT findings are limited to the Windows lab records reviewed; historical network connection coverage was not established.
 
 ---
 
@@ -75,7 +77,7 @@ Examples use synthetic records. Live collection, alerting, and sensor coverage r
 #### 🎯 662 Hack The Box targets compromised
 #### 📚 Completed 6 Hack The Box Academy learning paths
 #### 🤖 Built 10+ enterprise cybersecurity and AI security projects
-#### 🔍 Documented malware investigations across five malware families, with evidence, detection content, and incident reports
+#### 🔍 Documented isolated-lab malware investigations with evidence, detection content, and incident reports
 #### 🧪 Published TraceVector with 10 synthetic guided investigations and 30 practice steps
 #### 🔀 Reached [128 merged GitHub pull requests](https://github.com/pulls?q=is%3Apr+author%3Ajbanday808+is%3Amerged), including 66 focused updates to the Splunk threat-hunting project
 #### ☁️ Built security platforms across AWS, Microsoft Azure, Kubernetes, and OpenShift
@@ -261,6 +263,7 @@ Examples use synthetic records. Live collection, alerting, and sensor coverage r
 
 | Project | Description |
 |---|---|
+| 🔍 **[njRAT Static Analysis and Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/labs/njrat-incident-response)** | Kali static analysis, tested YARA rule, read-only Splunk hunts, and documented evidence limits. |
 | 🔍 **[APT29 / Midnight Blizzard Threat Hunting](https://github.com/jbanday808/apt-threat-hunting-public)** | Public-source report, KQL/SPL, Defender and Sentinel guides, ATT&CK mapping, and incident response. |
 | 🔍 **[RHEL 10.2 Splunk Threat Hunting Lab / TraceVector (WIP)](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting)** | Three-VM lab with syslog and endpoint checks, ATT&CK and cloud hunt guides, TraceVector, and Trellix briefing practice. Live validation is separate. |
 | 🔎 **RHEL 10 Elastic Security Engineering Home Lab** | Two-VM lab with Elastic Agent, Elastic Defend, Logstash, Kibana dashboards, and ES\|QL. |
@@ -315,6 +318,7 @@ The project distinguishes static findings, imported intelligence, and observed a
 
 These authorized, isolated-lab studies distinguish observed behavior from inferred capabilities.
 
+- **[njRAT](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/labs/njrat-incident-response)** — Tested a sample-derived YARA rule that matched one lab sample; family-wide detection was not validated. Reviewed **11,540 process-start records** and **3 DNS records** in Splunk with no exact indicator matches. One benign test verified delivery of a Sysmon network event, not historical coverage. No incident was confirmed. [Incident report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/labs/njrat-incident-response/incident-report.md) · [YARA rule walkthrough](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/labs/njrat-incident-response/rules/README.md).
 - **[RemcosRAT](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/remcos)** — Static and dynamic investigation, network evidence, detection content, and incident reporting. A separate **[HTA / CyberChef case](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/remcos-hta-cyberchef)** documents defensive decoding, behavioral evidence, remediation, and follow-up checks.
 - **[Agent Tesla](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/agenttesla)** — Documented network investigation using Zeek, Suricata, YARA, Splunk examples, and an incident report. Possible exfiltration remains an investigation finding to assess in context.
 - **[GootLoader](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/gootloader)** — Static JavaScript review, controlled dynamic analysis, Defender review, validated YARA, Sigma content, SPL hunts, and ATT&CK mapping. The recorded run did not establish second-stage activity.
