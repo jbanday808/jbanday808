@@ -70,6 +70,17 @@ TraceVector uses synthetic records. The njRAT findings are limited to the Window
 
 ---
 
+# Digital Forensics
+
+I use isolated labs to practice verifying evidence, reconstructing activity, and documenting what the evidence supports.
+
+- **[Windows disk and memory forensics](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/digital-forensics/windows-dfir/README.md):** Verified a synthetic disk image with SHA-256 and read the same practice note in Autopsy and FTK Imager. In a separate RAM exercise, I used Volatility 3 to confirm a known Notepad++ process.
+- **[Linux cron forensics](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/digital-forensics/linux-dfir-cron/README.md):** Used The Sleuth Kit to extract records from a verified practice image. The simulated logs showed the scheduled job ran, but the approval ticket covered a different job.
+
+[Browse the Digital Forensics portfolio](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/digital-forensics/README.md) for step-by-step guides, sanitized screenshots, and training reports.
+
+---
+
 # 🏆 Achievements
 
 #### 🛡️ Active Top Secret/SCI Clearance
