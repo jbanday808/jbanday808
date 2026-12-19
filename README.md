@@ -405,21 +405,13 @@ The repo documents offline checks. Live collection, Windows forwarding, secure L
 
 # Currently Building
 
-- **[RHEL 10.2 Splunk Threat Hunting Lab / TraceVector](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting)** — validating live endpoint and syslog telemetry, testing optional Kali/Arkime visibility, and maintaining the published TraceVector training workspace and Trellix consultant guides
-- Microsoft Entra ID Identity Governance
-- Okta Identity and Access Management
-- AWS Identity and Access Management
-- AWS IAM Identity Center
-- Enterprise Identity, Credential, and Access Management Platform
-- Hybrid Active Directory and Microsoft Entra ID
-- Zero Trust Identity Architecture
-- Detection Engineering with Sigma, YARA, and Suricata
-- Microsoft Sentinel Detection Engineering
-- Malware Analysis and YARA Detection Development
-- AI-Assisted SOC and Threat-Hunting Workflows
-- Cloud Security Automation
-- Security Orchestration and Automated Response
-- Kubernetes Threat Detection and Runtime Security
+- **[Splunk Threat Hunting Lab / TraceVector](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting):** Maintaining the synthetic analyst exercises and validating live endpoint, syslog, and network coverage separately.
+- **[HashWhisker Proactive Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/hashwhisker):** The exact-checksum hunt is documented. Next, verify one benign connection end to end before repeating the network search.
+- **[Digital Forensics Labs](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/digital-forensics):** Building beginner-friendly Windows and Linux investigations with checksum checkpoints, sanitized evidence, and incident reports.
+- **[Defender Email Investigation](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/defender-email-awareness):** Retesting Advanced Hunting visibility and validating live Splunk ingestion separately from the one-time CSV import.
+- **[AI-Assisted Threat Hunting](https://github.com/jbanday808/ai-threat-hunt-agent-foundry):** Building evidence review workflows with Microsoft Foundry, Sentinel, and Defender XDR. Analysts retain control of escalation and response decisions.
+
+**Other focus areas:** Identity governance and access management across Entra ID, Active Directory, Okta, and AWS IAM; Zero Trust; detection engineering with Sigma, YARA, Suricata, and Sentinel; malware analysis; cloud security automation, SOAR, and Kubernetes runtime security.
 
 ---
 
