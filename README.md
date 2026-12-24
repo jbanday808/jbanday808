@@ -59,6 +59,7 @@ My goal is to make investigations repeatable and their findings clear.
 
 | Case study | What it demonstrates |
 |---|---|
+| **[Storm-3429 / Ivanti ITSM cloud identity hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/storm-3429)** | Microsoft Entra ID, Defender Advanced Hunting, Sentinel, Azure Resource Manager, KQL, application credential review, Graph and mailbox investigation, and seven-step incident response. |
 | **[O-UNC-103 cloud identity hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/o-unc-103)** | Microsoft Defender Advanced Hunting, Entra ID, Sentinel, KQL, MFA and sign-in investigation, IOC validation, ATT&CK mapping, and a seven-step incident response guide. |
 | **[RKPRootkit Windows investigation](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/rkprootkit)** | Preserved Windows evidence, SHA-256 verification, Sysmon, Defender quarantine review, Splunk correlation, and reporting of telemetry limitations. |
 | **[Agent Tesla investigation](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/agenttesla)** | Packet captures, Zeek, Suricata, Splunk, YARA, Sigma, and evidence-based incident documentation. |
@@ -69,6 +70,8 @@ These projects distinguish authorized training and lab activity from professiona
 ---
 
 # Recent Threat-Hunting Work (November–December 2026)
+
+- **[Storm-3429 / Ivanti ITSM proactive threat hunt (December 24)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/storm-3429):** Compared 26 published IP indicators against 17,023 Microsoft Graph records with zero exact matches; reviewed 150 application sign-ins and 72 audit records. Application sign-in IPs were missing, so the overall hypothesis remained inconclusive; no compromise was confirmed. Published a beginner-friendly 12-step guide, 30 annotated KQL queries (27 executed, 3 optional), 35 sanitized screenshots, two diagrams, MITRE ATT&CK mapping and a seven-step response workflow. [CAT 0 hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/storm-3429/incident-response/incident-report.md).
 
 - **[O-UNC-103 proactive identity threat hunt (December 22)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/o-unc-103):** Reviewed actual, authorized Microsoft Entra ID and Sentinel records through Defender Advanced Hunting. Investigated 44 successful and four unsuccessful or interrupted sign-in records, including an incomplete MFA event. Used VirusTotal to review two IPv4 sources. No unauthorized access or O-UNC-103 activity was confirmed in available records; coverage gaps and remaining leads were documented. Published a 12-step walkthrough, 14 KQL hunt queries, six response-query templates, MITRE ATT&CK mapping, and an incident response decision guide. [CAT 0 hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/o-unc-103/incident-response/incident-report.md).
 
