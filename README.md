@@ -22,7 +22,7 @@
 
 </p>
 
-## Senior Cybersecurity Analyst | Senior SOC Analyst | Threat Hunter | SOC Operations | Cloud Security | AI-Assisted Security Operations
+## Cyber Incident Response | Senior SOC Analyst | Threat Hunting | Digital Forensics | Detection Engineering
 
 **Active Top Secret/SCI Clearance**
 
@@ -30,13 +30,15 @@
 
 # About Me
 
-I'm a cybersecurity professional with 9+ years supporting DoD and federal operations. I focus on security monitoring, threat hunting, incident response, and clear reporting for analysts and leadership.
+I'm a cybersecurity professional with 9+ years supporting DoD IT and cyber defense, including six years in SOC and network defense roles. My experience includes leading and mentoring six SOC analysts, coordinating incident response, investigating escalated security events, and briefing leadership on evidence, risk, and response priorities.
+
+I focus on evidence-driven investigations across endpoints, networks, and cloud identities, from alert triage and scoping through containment recommendations, remediation validation, documentation, and lessons learned.
 
 My background includes:
 
-- 🛡️ Security Operations Center operations, SIEM monitoring, alert triage, incident response, and security reporting
-- 🔍 Threat hunting, static malware analysis, detection engineering, threat intelligence, and indicator analysis
-- 🌐 Network traffic and protocol analysis, including lab exercises with Zeek, Suricata, Wireshark, and TShark
+- 🛡️ SOC leadership and analyst mentorship, risk-based alert triage, incident escalation, containment coordination, and incident reporting
+- 🔍 Proactive threat hunting, IOC validation, forensic log analysis, incident timelines, malware analysis, and detection engineering
+- 🌐 Network and endpoint investigations with Splunk, Trellix HX/EDR, Cisco FMC, Zeek, Suricata, and Wireshark; additional forensic practice in isolated labs
 - ☁️ AWS and Microsoft Azure security, Kubernetes security, DevSecOps, and Infrastructure as Code
 - 🔐 Microsoft Entra ID, identity and access management, role-based access control, and Zero Trust architecture
 - 📋 NIST Risk Management Framework, DISA STIG governance, vulnerability management, and continuous monitoring
@@ -53,9 +55,24 @@ My three-VM RHEL 10.2 Splunk lab covers Windows and Linux telemetry, SPL hunts, 
 
 My goal is to make investigations repeatable and their findings clear.
 
+### Start with my latest incident response and threat hunting work
+
+| Case study | What it demonstrates |
+|---|---|
+| **[O-UNC-103 cloud identity hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/o-unc-103)** | Microsoft Defender Advanced Hunting, Entra ID, Sentinel, KQL, MFA and sign-in investigation, IOC validation, ATT&CK mapping, and a seven-step incident response guide. |
+| **[RKPRootkit Windows investigation](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/rkprootkit)** | Preserved Windows evidence, SHA-256 verification, Sysmon, Defender quarantine review, Splunk correlation, and reporting of telemetry limitations. |
+| **[Agent Tesla investigation](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/agenttesla)** | Packet captures, Zeek, Suricata, Splunk, YARA, Sigma, and evidence-based incident documentation. |
+| **[Linux forensics guide](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/digital-forensics/linux-forensics-cheat-sheet)** | Beginner-friendly log analysis, verified disk images, The Sleuth Kit, and Autopsy. |
+
+These projects distinguish authorized training and lab activity from professional incident response experience.
+
 ---
 
 # Recent Threat-Hunting Work (November–December 2026)
+
+- **[O-UNC-103 proactive identity threat hunt (December 22)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/o-unc-103):** Reviewed actual, authorized Microsoft Entra ID and Sentinel records through Defender Advanced Hunting. Investigated 44 successful and four interrupted sign-in records, including an incomplete MFA event. Used VirusTotal to review two IPv4 sources. No unauthorized access or O-UNC-103 activity was confirmed in available records; coverage gaps and remaining leads were documented. Published a 12-step walkthrough, 14 KQL hunt queries, six response-query templates, MITRE ATT&CK mapping, and an incident response decision guide. [CAT 0 hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/o-unc-103/incident-response/incident-report.md).
+
+- **[RKPRootkit proactive hunt (December 20)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/rkprootkit):** Compared one exact checksum with 21 retained Sysmon driver-load records. No exact matches were found; driver-load coverage in the scoped hour was not established. Verified local Defender quarantine and documented the gap between local and Splunk records. [Hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/rkprootkit/incident-report.md).
 
 - **[njRAT static analysis and threat hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/njrat-incident-response):** Inspected a Windows sample in Kali without running it, tested a sample-derived YARA rule, and searched retained Windows lab logs in Splunk. No exact indicator matches were found in the reviewed process-start or DNS records.
 
@@ -74,6 +91,8 @@ TraceVector uses synthetic records. The njRAT findings are limited to the Window
 
 I use isolated labs to practice verifying evidence, reconstructing activity, and documenting what the evidence supports.
 
+- **[RKPRootkit digital forensics](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/digital-forensics/rkprootkit):** Reviewed preserved Windows logs and verified evidence with SHA-256. Distinguished confirmed quarantine from unverified driver execution.
+- **[Linux forensics cheat sheet](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/digital-forensics/linux-forensics-cheat-sheet):** Step-by-step Linux log and disk-image investigation with shell utilities, The Sleuth Kit, and Autopsy.
 - **[Windows disk and memory forensics](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/digital-forensics/windows-dfir/README.md):** Verified a synthetic disk image with SHA-256 and read the same practice note in Autopsy and FTK Imager. In a separate RAM exercise, I used Volatility 3 to confirm a known Notepad++ process.
 - **[Linux cron forensics](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/digital-forensics/linux-dfir-cron/README.md):** Used The Sleuth Kit to extract records from a verified practice image. The simulated logs showed the scheduled job ran, but the approval ticket covered a different job.
 
@@ -144,10 +163,12 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 
 ## 🛡️ Security Operations and Threat Detection
 
-- Security Operations Center Operations
-- Alert Triage and Investigation
+- SOC Operations, Shift Leadership, and Analyst Mentorship
+- Risk-Based Alert Triage, Prioritization, and Escalation
 - Threat Hunting
-- Incident Response
+- Incident Response, Containment Coordination, and Remediation Validation
+- Forensic Log Analysis and Evidence-Based Timelines
+- Incident Reporting and Case Management (TheHive)
 - Cyber Intrusion Analysis
 - Detection Engineering
 - Malware Analysis
@@ -274,6 +295,9 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 
 | Project | Description |
 |---|---|
+| 🛡️ **[O-UNC-103 Cloud Identity Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/o-unc-103)** | Entra ID, Sentinel, Defender XDR, KQL, MFA analysis, ATT&CK and seven-step incident response. No confirmed intrusion; limitations documented. |
+| 🔎 **[RKPRootkit Windows Forensics and Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/rkprootkit)** | Verified evidence, Sysmon, Defender quarantine, Splunk correlation and evidence limitations. |
+| 📚 **[Linux Forensics Cheat Sheet](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/digital-forensics/linux-forensics-cheat-sheet)** | Beginner-friendly Linux log and disk-image analysis with documented validation steps. |
 | 🔍 **[njRAT Static Analysis and Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/njrat-incident-response)** | Kali static analysis, tested YARA rule, read-only Splunk hunts, and documented evidence limits. |
 | 🔍 **[APT29 / Midnight Blizzard Threat Hunting](https://github.com/jbanday808/apt-threat-hunting-public)** | Public-source report, KQL/SPL, Defender and Sentinel guides, ATT&CK mapping, and incident response. |
 | 🔍 **[RHEL 10.2 Splunk Threat Hunting Lab / TraceVector (WIP)](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting)** | Three-VM lab with syslog and endpoint checks, ATT&CK and cloud hunt guides, TraceVector, and Trellix briefing practice. Live validation is separate. |
@@ -455,12 +479,13 @@ I'm interested in opportunities involving:
 
 # Professional Focus
 
-I’m interested in roles that combine SOC work, threat hunting, detection engineering, incident response, cloud security, and analyst development.
+I’m interested in cybersecurity roles that combine incident response, digital forensics, proactive threat hunting, detection engineering, and analyst development. I bring experience investigating escalated SOC events and coordinating response priorities, with a focus on preserving evidence, explaining technical findings to leadership, and minimizing operational disruption.
 
 My approach emphasizes:
 
 - Evidence-based investigations
-- Clear escalation criteria
+- Risk-based escalation and containment recommendations
+- Evidence preservation, timeline reconstruction, and remediation validation
 - Repeatable threat-hunting processes
 - Actionable detection content
 - High-quality incident documentation
