@@ -70,18 +70,28 @@ These projects distinguish authorized training and lab activity from professiona
 
 # Recent Threat-Hunting Work (November–December 2026)
 
-- **[O-UNC-103 proactive identity threat hunt (December 22)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/o-unc-103):** Reviewed actual, authorized Microsoft Entra ID and Sentinel records through Defender Advanced Hunting. Investigated 44 successful and four interrupted sign-in records, including an incomplete MFA event. Used VirusTotal to review two IPv4 sources. No unauthorized access or O-UNC-103 activity was confirmed in available records; coverage gaps and remaining leads were documented. Published a 12-step walkthrough, 14 KQL hunt queries, six response-query templates, MITRE ATT&CK mapping, and an incident response decision guide. [CAT 0 hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/o-unc-103/incident-response/incident-report.md).
+- **[O-UNC-103 proactive identity threat hunt (December 22)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/o-unc-103):** Reviewed actual, authorized Microsoft Entra ID and Sentinel records through Defender Advanced Hunting. Investigated 44 successful and four unsuccessful or interrupted sign-in records, including an incomplete MFA event. Used VirusTotal to review two IPv4 sources. No unauthorized access or O-UNC-103 activity was confirmed in available records; coverage gaps and remaining leads were documented. Published a 12-step walkthrough, 14 KQL hunt queries, six response-query templates, MITRE ATT&CK mapping, and an incident response decision guide. [CAT 0 hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/o-unc-103/incident-response/incident-report.md).
 
 - **[RKPRootkit proactive hunt (December 20)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/rkprootkit):** Compared one exact checksum with 21 retained Sysmon driver-load records. No exact matches were found; driver-load coverage in the scoped hour was not established. Verified local Defender quarantine and documented the gap between local and Splunk records. [Hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/rkprootkit/incident-report.md).
 
+- **[HashWhisker proactive threat hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/hashwhisker):** Used Splunk to search 1,844 SHA-256-bearing Windows process-start records for an exact published checksum; zero matches. Network activity was not assessed because usable connection logs were unavailable. [Hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/hashwhisker/incident-report.md).
+
+- **[Microsoft Defender email investigation (December 16)](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/defender-email-awareness/proactive-threat-hunt.md):** Verified a harmless email delivery through Outlook and Defender Threat Explorer, found one matching imported Splunk record, and documented missing Advanced Hunting results. No phishing incident was confirmed. [Hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/defender-email-awareness/incident-report.md).
+
+- **[MacFinger ClickFix / DownTheDRAIN (December 10 capture)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/macfinger-down-the-drain):** Verified and examined a saved PCAP in Kali with Zeek, Wireshark, and VirusTotal. Corroborated the reported network activity and file-transfer metadata without claiming endpoint execution or credential theft.
+
+- **[ClearFake ClickFix / ACR-Amatera](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/clearfake-amatera):** Analyzed a published Windows training PCAP with Zeek, Wireshark, Suricata and YARA. Corroborated six established TLS sessions to five reported follow-on hostnames; endpoint execution was not established. [Hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/clearfake-amatera/reports/incident-report.md).
+
 - **[njRAT static analysis and threat hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/njrat-incident-response):** Inspected a Windows sample in Kali without running it, tested a sample-derived YARA rule, and searched retained Windows lab logs in Splunk. No exact indicator matches were found in the reviewed process-start or DNS records.
 
-- **[APT29 / Midnight Blizzard](https://github.com/jbanday808/apt-threat-hunting-public):** Published a public-source hunt report, annotated KQL/SPL, Defender and Sentinel walkthroughs, ATT&CK mapping, and a seven-phase response playbook. The report documents adding 18 published Poisoned Source indicators to Sentinel without claiming a local sighting or compromise.
+- **[APT29 / Midnight Blizzard](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/APT29):** Published a public-source hunt report, annotated KQL/SPL, Defender and Sentinel walkthroughs, ATT&CK mapping, and a seven-phase response playbook. The report documents adding 18 published Poisoned Source indicators to Sentinel without claiming a local sighting or compromise.
 
 - **TraceVector:** Released version 9 with ten synthetic investigations and ten lab follow-up guides. Notes stay in the browser and can be exported for private backup.
 - **Hunt evidence:** Added syslog, endpoint acceptance, Splunk timestamp, ATT&CK, and optional AWS and Entra identity guides.
 - **Customer communication:** Added a Trellix role guide, presentation, and worksheets for explaining hunts without claiming a deployment or customer outcome.
 - **Repository delivery:** Merged 66 focused pull requests ([#46](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting/pull/46) through [#111](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting/pull/111)) to improve the threat-hunting project.
+
+[Browse the complete threat-hunt portfolio](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt), including the [synthetic SOC escalation exercise](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/soc-escalation) and the [RandApp / DotNetAgent hunt guide](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/randapp) (guide only; no confirmed hunt result).
 
 TraceVector uses synthetic records. The njRAT findings are limited to the Windows lab records reviewed; historical network connection coverage was not established.
 
@@ -298,6 +308,10 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 | 🛡️ **[O-UNC-103 Cloud Identity Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/o-unc-103)** | Entra ID, Sentinel, Defender XDR, KQL, MFA analysis, ATT&CK and seven-step incident response. No confirmed intrusion; limitations documented. |
 | 🔎 **[RKPRootkit Windows Forensics and Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/rkprootkit)** | Verified evidence, Sysmon, Defender quarantine, Splunk correlation and evidence limitations. |
 | 📚 **[Linux Forensics Cheat Sheet](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/digital-forensics/linux-forensics-cheat-sheet)** | Beginner-friendly Linux log and disk-image analysis with documented validation steps. |
+| 🔍 **[HashWhisker Windows Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/hashwhisker)** | Splunk exact-checksum hunt; network visibility limitations documented. |
+| 📧 **[Microsoft Defender Email Investigation](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/defender-email-awareness)** | Defender Explorer, email delivery verification, KQL and Splunk coverage checks. |
+| 🌐 **[MacFinger / DownTheDRAIN PCAP Lab](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/macfinger-down-the-drain)** | Zeek network timeline, Wireshark, file-transfer evidence, and evidence limits. |
+| 🌐 **[ClearFake ClickFix Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/clearfake-amatera)** | Offline PCAP analysis, Suricata detection validation, YARA, and ATT&CK mapping. |
 | 🔍 **[njRAT Static Analysis and Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/njrat-incident-response)** | Kali static analysis, tested YARA rule, read-only Splunk hunts, and documented evidence limits. |
 | 🔍 **[APT29 / Midnight Blizzard Threat Hunting](https://github.com/jbanday808/apt-threat-hunting-public)** | Public-source report, KQL/SPL, Defender and Sentinel guides, ATT&CK mapping, and incident response. |
 | 🔍 **[RHEL 10.2 Splunk Threat Hunting Lab / TraceVector (WIP)](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting)** | Three-VM lab with syslog and endpoint checks, ATT&CK and cloud hunt guides, TraceVector, and Trellix briefing practice. Live validation is separate. |
@@ -412,7 +426,7 @@ The repo documents offline checks. Live collection, Windows forwarding, secure L
 
 | Repository | Link |
 |---|---|
-| APT29 / Midnight Blizzard Threat Hunting | https://github.com/jbanday808/apt-threat-hunting-public |
+| Proactive Threat Hunting, Incident Response and Digital Forensics | https://github.com/jbanday808/apt-threat-hunting-public |
 | RHEL 10.2 Splunk Threat Hunting Lab (WIP) | https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting |
 | RHEL 10 Elastic Security Engineering Home Lab | https://github.com/jbanday808/elastic-security-engineering-rhel10 |
 | Microsoft Zero Trust, RMF & DISA STIG Architecture | https://github.com/jbanday808/microsoft-zero-trust-rmf |
