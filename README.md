@@ -22,7 +22,7 @@
 
 </p>
 
-## Cyber Incident Response | Senior SOC Analyst | Threat Hunting | Digital Forensics | Detection Engineering
+## Proactive Threat Hunting | Digital Forensics & Incident Response (DFIR) | Malware Analysis & Reverse Engineering | Detection Engineering
 
 **Active Top Secret/SCI Clearance**
 
@@ -57,8 +57,14 @@ My goal is to make investigations repeatable and their findings clear.
 
 ### Start with my latest incident response and threat hunting work
 
+[Complete cybersecurity portfolio](https://github.com/jbanday808/apt-threat-hunting-public) · [Threat Hunting](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt) · [Static Analysis](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/static-analysis) · [Dynamic Analysis](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/dynamic-analysis) · [Reverse Engineering](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/reverse-engineering) · [Detection Engineering](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering) · [Digital Forensics](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/digital-forensics) · [Incident Response](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/incident-response)
+
 | Case study | What it demonstrates |
 |---|---|
+| **[Patchwork / QuasarRAT proactive threat hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/patchwork)** | Ghidra, Sysmon, Noriben, Defender XDR, eight KQL searches, exact-sample YARA and incident response. 47 sanitized evidence figures. |
+| **[WannaCry ransomware analysis](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/wannacry)** | Ghidra, Sysmon, Noriben, Defender, YARA, SPL, Autopsy and The Sleuth Kit. 56 evidence figures; no successful ransomware execution confirmed. |
+| **[BLINDINGCAN published-research analysis](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/blindingcan)** | Built a benign 64-bit research analyzer in Visual Studio Enterprise, reviewed five functions in IDA Pro and verified integrity. 19 evidence figures. |
+| **[DeskRAT static analysis](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/static-analysis/deskrat)** | Windows shortcut metadata, hashes, strings, LNKInfo and ExifTool; 18 evidence figures. |
 | **[Storm-3429 / Ivanti ITSM cloud identity hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/storm-3429)** | Microsoft Entra ID, Defender Advanced Hunting, Sentinel, Azure Resource Manager, KQL, application credential review, Graph and mailbox investigation, and seven-step incident response. |
 | **[O-UNC-103 cloud identity hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/o-unc-103)** | Microsoft Defender Advanced Hunting, Entra ID, Sentinel, KQL, MFA and sign-in investigation, IOC validation, ATT&CK mapping, and a seven-step incident response guide. |
 | **[RKPRootkit Windows investigation](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/rkprootkit)** | Preserved Windows evidence, SHA-256 verification, Sysmon, Defender quarantine review, Splunk correlation, and reporting of telemetry limitations. |
@@ -71,19 +77,27 @@ These projects distinguish authorized training and lab activity from professiona
 
 # Recent Threat-Hunting Work (November–December 2026)
 
-- **[Storm-3429 / Ivanti ITSM proactive threat hunt (December 24)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/storm-3429):** Compared 26 published IP indicators against 17,023 Microsoft Graph records with zero exact matches; reviewed 150 application sign-ins and 72 audit records. Application sign-in IPs were missing, so the overall hypothesis remained inconclusive; no compromise was confirmed. Published a beginner-friendly 12-step guide, 30 annotated KQL queries (27 executed, 3 optional), 35 sanitized screenshots, two diagrams, MITRE ATT&CK mapping and a seven-step response workflow. [CAT 0 hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/storm-3429/incident-response/incident-report.md).
+- **[Patchwork / QuasarRAT (December 26)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/patchwork):** Verified a QuasarRAT-associated sample, analyzed 5,978 extracted string lines and six Ghidra function entries, and reviewed local Sysmon, Noriben and Defender evidence. Validated an exact-sample YARA rule and ran eight KQL searches; seven targeted searches returned zero matches in available cloud data, which did not cover the lab period. Verified 13 Windows evidence files and a completed Defender full scan with zero threats found. Cloud hunt inconclusive; no production compromise or Patchwork attribution confirmed. [Incident report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/patchwork/incident-report.md).
 
-- **[O-UNC-103 proactive identity threat hunt (December 22)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/o-unc-103):** Reviewed actual, authorized Microsoft Entra ID and Sentinel records through Defender Advanced Hunting. Investigated 44 successful and four unsuccessful or interrupted sign-in records, including an incomplete MFA event. Used VirusTotal to review two IPv4 sources. No unauthorized access or O-UNC-103 activity was confirmed in available records; coverage gaps and remaining leads were documented. Published a 12-step walkthrough, 14 KQL hunt queries, six response-query templates, MITRE ATT&CK mapping, and an incident response decision guide. [CAT 0 hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/o-unc-103/incident-response/incident-report.md).
+- **[WannaCry ransomware (December 25)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/wannacry):** Examined a 64-bit DLL with Ghidra, verified 16 preserved evidence files, validated four YARA strings, prepared five SPL queries, and recovered four files from a forensic training image using Autopsy and The Sleuth Kit. The direct launch was unsuccessful; Defender detected the matching file, and the lab case was closed after manual removal and scan verification. [Incident report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/wannacry/incident-report.md).
 
-- **[RKPRootkit proactive hunt (December 20)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/rkprootkit):** Compared one exact checksum with 21 retained Sysmon driver-load records. No exact matches were found; driver-load coverage in the scoped hour was not established. Verified local Defender quarantine and documented the gap between local and Splunk records. [Hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/rkprootkit/incident-report.md).
+- **[BLINDINGCAN published-research analysis (December 25)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/blindingcan):** Compiled and reverse-engineered a benign research analyzer using Visual Studio Enterprise and IDA Pro; reviewed nine research entries across three case labels and identified five functions. Verified file integrity before and after analysis. CAT 0 training; no actual BLINDINGCAN malware execution. [Research report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/blindingcan/incident-report.md).
 
-- **[HashWhisker proactive threat hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/hashwhisker):** Used Splunk to search 1,844 SHA-256-bearing Windows process-start records for an exact published checksum; zero matches. Network activity was not assessed because usable connection logs were unavailable. [Hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/hashwhisker/incident-report.md).
+- **[DeskRAT static analysis (December 24)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/static-analysis/deskrat):** Identified a Windows shortcut and examined its metadata and readable text without execution; verified six evidence files. [Incident report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/deskrat/incident-report.md).
 
-- **[Microsoft Defender email investigation (December 16)](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/defender-email-awareness/proactive-threat-hunt.md):** Verified a harmless email delivery through Outlook and Defender Threat Explorer, found one matching imported Splunk record, and documented missing Advanced Hunting results. No phishing incident was confirmed. [Hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/defender-email-awareness/incident-report.md).
+- **[Storm-3429 / Ivanti ITSM proactive threat hunt (December 24)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/storm-3429):** Compared 26 published IP indicators against 17,023 Microsoft Graph records with zero exact matches; reviewed 150 application sign-ins and 72 audit records. Application sign-in IPs were missing, so the overall hypothesis remained inconclusive; no compromise was confirmed. Published a beginner-friendly 12-step guide, 30 annotated KQL queries (27 executed, 3 optional), 35 sanitized screenshots, two diagrams, MITRE ATT&CK mapping and a seven-step response workflow. [CAT 0 hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/storm-3429/incident-report.md).
+
+- **[O-UNC-103 proactive identity threat hunt (December 22)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/o-unc-103):** Reviewed actual, authorized Microsoft Entra ID and Sentinel records through Defender Advanced Hunting. Investigated 44 successful and four unsuccessful or interrupted sign-in records, including an incomplete MFA event. Used VirusTotal to review two IPv4 sources. No unauthorized access or O-UNC-103 activity was confirmed in available records; coverage gaps and remaining leads were documented. Published a 12-step walkthrough, 14 KQL hunt queries, six response-query templates, MITRE ATT&CK mapping, and an incident response decision guide. [CAT 0 hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/o-unc-103/incident-report.md).
+
+- **[RKPRootkit proactive hunt (December 20)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/rkprootkit):** Compared one exact checksum with 21 retained Sysmon driver-load records. No exact matches were found; driver-load coverage in the scoped hour was not established. Verified local Defender quarantine and documented the gap between local and Splunk records. [Hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/rkprootkit/threat-hunt-report.md).
+
+- **[HashWhisker proactive threat hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/hashwhisker):** Used Splunk to search 1,844 SHA-256-bearing Windows process-start records for an exact published checksum; zero matches. Network activity was not assessed because usable connection logs were unavailable. [Hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/hashwhisker/incident-report.md).
+
+- **[Microsoft Defender email investigation (December 16)](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/defender-email-awareness/proactive-threat-hunt.md):** Verified a harmless email delivery through Outlook and Defender Threat Explorer, found one matching imported Splunk record, and documented missing Advanced Hunting results. No phishing incident was confirmed. [Hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-email-awareness/incident-report.md).
 
 - **[MacFinger ClickFix / DownTheDRAIN (December 10 capture)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/macfinger-down-the-drain):** Verified and examined a saved PCAP in Kali with Zeek, Wireshark, and VirusTotal. Corroborated the reported network activity and file-transfer metadata without claiming endpoint execution or credential theft.
 
-- **[ClearFake ClickFix / ACR-Amatera](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/clearfake-amatera):** Analyzed a published Windows training PCAP with Zeek, Wireshark, Suricata and YARA. Corroborated six established TLS sessions to five reported follow-on hostnames; endpoint execution was not established. [Hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/clearfake-amatera/reports/incident-report.md).
+- **[ClearFake ClickFix / ACR-Amatera](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/clearfake-amatera):** Analyzed a published Windows training PCAP with Zeek, Wireshark, Suricata and YARA. Corroborated six established TLS sessions to five reported follow-on hostnames; endpoint execution was not established. [Hunt report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/clearfake-amatera/incident-report.md).
 
 - **[njRAT static analysis and threat hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/njrat-incident-response):** Inspected a Windows sample in Kali without running it, tested a sample-derived YARA rule, and searched retained Windows lab logs in Splunk. No exact indicator matches were found in the reviewed process-start or DNS records.
 
@@ -146,6 +160,8 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 - Detection Engineering
 - Malware Analysis
 - Static Malware Analysis
+- Reverse Engineering (Ghidra and IDA Pro)
+- Digital Forensics
 - Threat Intelligence
 - Behavioral Threat Hunting
 - Microsoft Sentinel
@@ -216,7 +232,11 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 - Falco
 - Trivy
 - Process Monitor
+- Sysmon
+- Noriben
+- Ghidra
 - IDA Pro
+- Autopsy and The Sleuth Kit
 - dnSpy
 - CyberChef
 - VirusTotal
@@ -287,6 +307,7 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 - Linux
 - Windows
 - Visual Studio Code
+- Visual Studio Enterprise
 - Windows Subsystem for Linux
 
 ## 📋 Governance and Architecture
@@ -308,6 +329,9 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 
 | Project | Description |
 |---|---|
+| 🛡️ **[Patchwork / QuasarRAT Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/patchwork)** | Static and recorded dynamic evidence, Ghidra, YARA, Defender KQL, incident response and recovery validation. |
+| 🔎 **[WannaCry Malware Analysis and Digital Forensics](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/wannacry)** | Ghidra, YARA, SPL, Defender and forensic file recovery; no confirmed ransomware execution. |
+| 📚 **[BLINDINGCAN Published-Research Analysis](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/blindingcan)** | Benign research analyzer, Visual Studio Enterprise, IDA Pro, verified integrity and evidence documentation. |
 | 🛡️ **[O-UNC-103 Cloud Identity Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/o-unc-103)** | Entra ID, Sentinel, Defender XDR, KQL, MFA analysis, ATT&CK and seven-step incident response. No confirmed intrusion; limitations documented. |
 | 🔎 **[RKPRootkit Windows Forensics and Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/rkprootkit)** | Verified evidence, Sysmon, Defender quarantine, Splunk correlation and evidence limitations. |
 | 📚 **[Linux Forensics Cheat Sheet](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/digital-forensics/linux-forensics-cheat-sheet)** | Beginner-friendly Linux log and disk-image analysis with documented validation steps. |
@@ -370,7 +394,7 @@ The project distinguishes static findings, imported intelligence, and observed a
 
 These authorized, isolated-lab studies distinguish observed behavior from inferred capabilities.
 
-- **[njRAT](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/njrat-incident-response)** — Tested a sample-derived YARA rule that matched one lab sample; family-wide detection was not validated. Reviewed **11,540 process-start records** and **3 DNS records** in Splunk with no exact indicator matches. One benign test verified delivery of a Sysmon network event, not historical coverage. No incident was confirmed. [Incident report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/malware/njrat-incident-response/incident-report.md) · [YARA rule walkthrough](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/malware/njrat-incident-response/rules/README.md).
+- **[njRAT](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/njrat-incident-response)** — Tested a sample-derived YARA rule that matched one lab sample; family-wide detection was not validated. Reviewed **11,540 process-start records** and **3 DNS records** in Splunk with no exact indicator matches. One benign test verified delivery of a Sysmon network event, not historical coverage. No incident was confirmed. [Incident report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/njrat/incident-report.md) · [YARA rule walkthrough](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/njrat/rules/README.md).
 - **[RemcosRAT](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/remcos)** — Static and dynamic investigation, network evidence, detection content, and incident reporting. A separate **[HTA / CyberChef case](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/remcos-hta-cyberchef)** documents defensive decoding, behavioral evidence, remediation, and follow-up checks.
 - **[Agent Tesla](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/agenttesla)** — Documented network investigation using Zeek, Suricata, YARA, Splunk examples, and an incident report. Possible exfiltration remains an investigation finding to assess in context.
 - **[GootLoader](https://github.com/jbanday808/ai-powered-threat-detection-platform/tree/main/case-studies/gootloader)** — Static JavaScript review, controlled dynamic analysis, Defender review, validated YARA, Sigma content, SPL hunts, and ATT&CK mapping. The recorded run did not establish second-stage activity.
