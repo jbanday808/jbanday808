@@ -61,6 +61,7 @@ My goal is to make investigations repeatable and their findings clear.
 
 | Case study | What it demonstrates |
 |---|---|
+| **[Cross-APT Threat Hunt Correlation / MITRE ATT&CK Navigator](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation)** | Compared 31 mapped techniques across 10 proactive threat cases; prepared scored Navigator layers, an evidence matrix and beginner-friendly walkthroughs. |
 | **[Patchwork / QuasarRAT proactive threat hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/patchwork)** | Ghidra, Sysmon, Noriben, Defender XDR, eight KQL searches, exact-sample YARA and incident response. 47 sanitized evidence figures. |
 | **[WannaCry ransomware analysis](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/wannacry)** | Ghidra, Sysmon, Noriben, Defender, YARA, SPL, Autopsy and The Sleuth Kit. 56 evidence figures; no successful ransomware execution confirmed. |
 | **[BLINDINGCAN published-research analysis](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/blindingcan)** | Built a benign 64-bit research analyzer in Visual Studio Enterprise, reviewed five functions in IDA Pro and verified integrity. 19 evidence figures. |
@@ -76,6 +77,8 @@ These projects distinguish authorized training and lab activity from professiona
 ---
 
 # Recent Threat-Hunting Work (November–December 2026)
+
+- **[Cross-APT threat hunt correlation (December 27)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation):** Mapped 31 unique ATT&CK techniques across 10 documented threat hunts using MITRE ATT&CK Enterprise Navigator. Web Protocols (T1071.001) was the most shared mapped technique, appearing in four hunts. Published a combined layer, ten pre-scored individual layers, a manual comparison guide, a correlation CSV and 20 supporting evidence screenshots. Scores identify overlap for detection planning, not confirmed compromises or severity.
 
 - **[Patchwork / QuasarRAT (December 26)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/patchwork):** Verified a QuasarRAT-associated sample, analyzed 5,978 extracted string lines and six Ghidra function entries, and reviewed local Sysmon, Noriben and Defender evidence. Validated an exact-sample YARA rule and ran eight KQL searches; seven targeted searches returned zero matches in available cloud data, which did not cover the lab period. Verified 13 Windows evidence files and a completed Defender full scan with zero threats found. Cloud hunt inconclusive; no production compromise or Patchwork attribution confirmed. [Incident report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/patchwork/incident-report.md).
 
@@ -250,7 +253,7 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 - Kusto Query Language
 - Elasticsearch Query Language (ES|QL)
 - STIX 2.1
-- MITRE ATT&CK
+- MITRE ATT&CK and ATT&CK Navigator (cross-hunt correlation)
 - Indicators of Compromise
 - Behavioral Watchlists
 - Threat-Intelligence Import and Validation
@@ -329,6 +332,7 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 
 | Project | Description |
 |---|---|
+| 🛡️ **[Proactive Threat Hunt Correlation / MITRE ATT&CK Navigator](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation)** | Ten documented hunts, 31 mapped techniques, reusable Navigator layers, evidence links and beginner-friendly correlation workflows. |
 | 🛡️ **[Patchwork / QuasarRAT Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/patchwork)** | Static and recorded dynamic evidence, Ghidra, YARA, Defender KQL, incident response and recovery validation. |
 | 🔎 **[WannaCry Malware Analysis and Digital Forensics](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/wannacry)** | Ghidra, YARA, SPL, Defender and forensic file recovery; no confirmed ransomware execution. |
 | 📚 **[BLINDINGCAN Published-Research Analysis](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/blindingcan)** | Benign research analyzer, Visual Studio Enterprise, IDA Pro, verified integrity and evidence documentation. |
