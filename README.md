@@ -164,7 +164,6 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 | Academy ranking | **Top 1%** |
 | HTB rank | **Prodigy** |
 | Academy level | **80** |
-| Academy membership status | **Platinum** |
 | Authorized lab targets (transcript metric: targets compromised) | **689** |
 | Completed learning paths | **6** |
 | Completed individual modules | **84** |
