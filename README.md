@@ -141,6 +141,7 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 
 #### 🛡️ Active Top Secret/SCI Clearance
 #### 🏅 Top 1% on Hack The Box Academy
+#### 🏆 HTB Rank: Prodigy | Level 80
 #### 🎯 Targets compromised: 689
 #### 📚 Completed 6 Hack The Box Academy learning paths and 84 individual modules
 #### ✅ Completed 1,291 sections across fully completed Academy modules
@@ -156,11 +157,14 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 
 # 📚 Hack The Box Academy – Training Accomplishments
 
-**Student transcript dated December 29, 2026.** All target activity refers to authorized Hack The Box Academy training environments.
+**Student transcript dated December 29, 2026; rank, level and enrollment reflect the December 28, 2026 (HST) Academy dashboard.** All target activity refers to authorized Hack The Box Academy training environments.
 
 | Achievement | Verified total |
 |---|---:|
 | Academy ranking | **Top 1%** |
+| HTB rank | **Prodigy** |
+| Academy level | **80** |
+| Academy membership status | **Platinum** |
 | Authorized lab targets (transcript metric: targets compromised) | **689** |
 | Completed learning paths | **6** |
 | Completed individual modules | **84** |
@@ -171,6 +175,18 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 | Authorized offensive-security modules completed | **43** |
 
 Module and section counts include only transcript entries marked 100% complete. Learning paths can contain overlapping modules; path totals are not added to the unique module count.
+
+## 🚀 Currently Enrolled – Detection Engineer
+
+| Training milestone | Current status |
+|---|---|
+| Job role path | **Detection Engineer** |
+| Certification pathway | **CDEP (Certified Detection Engineering Principal) preparation** |
+| Difficulty | Hard |
+| Total modules | 13 |
+| Path progress | **19.2% – In Progress** |
+
+Progress reflects the Academy dashboard on December 28, 2026 (HST). Enrollment and progress do not represent completion of the path or award of the CDEP certification.
 
 ## 🎓 Completed Learning Paths
 
@@ -655,6 +671,7 @@ The repo documents offline checks. Live collection, Windows forwarding, secure L
 
 # Currently Building
 
+- **HTB Academy Detection Engineer Job Role Path (In Progress):** Enrolled in the 13-module CDEP-aligned training path; 19.2% completed as of December 28, 2026 (HST). Continuing to develop practical detection engineering and defensive investigation skills.
 - **[Detection Engineering Cheat Sheet (Module Completed)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet):** Completed the 29-section HTB Academy module. Maintaining the beginner-friendly defensive reference, Ghidra function glossary, Windows telemetry examples, evidence checks and alert review model.
 - **[Splunk Threat Hunting Lab / TraceVector](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting):** Maintaining the synthetic analyst exercises and validating live endpoint, syslog, and network coverage separately.
 - **[HashWhisker Proactive Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/hashwhisker):** The exact-checksum hunt is documented. Next, verify one benign connection end to end before repeating the network search.
