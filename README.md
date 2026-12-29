@@ -8,6 +8,7 @@
 ![CNDA](https://img.shields.io/badge/EC--Council-CNDA-green?style=for-the-badge)
 ![ITIL v4](https://img.shields.io/badge/ITIL-v4-purple?style=for-the-badge)
 ![Hack The Box Academy](https://img.shields.io/badge/Hack%20The%20Box%20Academy-Top%201%25-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
+![HTB Academy learning progress](https://img.shields.io/badge/HTB%20Academy-84%20Modules%20%7C%206%20Paths-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
 [![HTB Academy Detection Engineering](https://img.shields.io/badge/HTB%20Academy-Detection%20Engineering%20%7C%2029%2F29-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)
 ![AWS Cloud](https://img.shields.io/badge/Cloud-AWS-orange?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
@@ -140,8 +141,9 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 
 #### 🛡️ Active Top Secret/SCI Clearance
 #### 🏅 Top 1% on Hack The Box Academy
-#### 🎯 662 Hack The Box targets compromised
-#### 📚 Completed 6 Hack The Box Academy learning paths
+#### 🎯 689 Hack The Box Academy training targets compromised (authorized lab activity)
+#### 📚 Completed 6 Hack The Box Academy learning paths and 84 individual modules
+#### ✅ Completed 1,291 sections across fully completed Academy modules
 #### 🎉 Completed [Introduction to Detection Engineering](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet) at HTB Academy (29/29 sections, December 28, 2026)
 #### 🏅 Earned six Microsoft Applied Skills credentials through assessed hands-on exercises (October–November 2026)
 #### 🤖 Built 10+ enterprise cybersecurity and AI security projects
@@ -149,6 +151,172 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 #### 🧪 Published TraceVector with 10 synthetic guided investigations and 30 practice steps
 #### 🔀 Reached [128 merged GitHub pull requests](https://github.com/pulls?q=is%3Apr+author%3Ajbanday808+is%3Amerged), including 66 focused updates to the Splunk threat-hunting project
 #### ☁️ Built security platforms across AWS, Microsoft Azure, Kubernetes, and OpenShift
+
+---
+
+# 📚 Hack The Box Academy – Training Accomplishments
+
+**Student transcript dated December 29, 2026.** All target activity refers to authorized Hack The Box Academy training environments.
+
+| Achievement | Verified total |
+|---|---:|
+| Academy ranking | **Top 1%** |
+| Authorized lab targets (transcript metric: targets compromised) | **689** |
+| Completed learning paths | **6** |
+| Completed individual modules | **84** |
+| Sections within fully completed modules | **1,291** |
+| Defensive modules completed | **20** |
+| Combined offensive and defensive (Purple) modules completed | **3** |
+| General modules completed | **18** |
+| Authorized offensive-security modules completed | **43** |
+
+Module and section counts include only transcript entries marked 100% complete. Learning paths can contain overlapping modules; path totals are not added to the unique module count.
+
+## 🎓 Completed Learning Paths
+
+| Learning path | Modules in path | Status |
+|---|---:|---|
+| Basic Toolset | 7 | ✅ 100% |
+| Cracking into Hack the Box | 3 | ✅ 100% |
+| Local Privilege Escalation | 2 | ✅ 100% |
+| Penetration Tester | 28 | ✅ 100% |
+| SOC Analyst | 15 | ✅ 100% |
+| AI Red Teamer | 12 | ✅ 100% |
+
+## 🎯 Key Completed Training Areas
+
+| Area | Practical learning |
+|---|---|
+| Detection engineering | Designing, testing and reviewing defensive detection logic; correlating Windows security events. |
+| SOC operations and threat hunting | Investigating recorded endpoint, network and email activity; using Splunk, Elastic, XDR and EDR concepts. |
+| Digital forensics | Reviewing Windows and Linux evidence, user activity and AWS cloud forensics. |
+| Malware analysis | Static file examination, reverse engineering fundamentals and evidence-based reporting. |
+| AI security | AI foundations, defensive security evaluation, responsible adversarial testing in authorized labs and AI defense. |
+| Security assessment | Understanding security risks and communicating findings and remediation opportunities. |
+
+**Featured completion:** [Introduction to Detection Engineering](https://academy.hackthebox.com/course/preview/introduction-to-detection-engineering), all 29 sections completed. [View my defensive study guide](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet).
+
+## Full Completed Module Inventory
+
+Expand a category to view completed Academy training modules and section counts.
+
+<details>
+<summary><strong>Defensive Security (20)</strong></summary>
+
+| Completed module | Sections |
+|---|---:|
+| Secure Coding 101: JavaScript | 17 |
+| JavaScript Deobfuscation | 11 |
+| Security Monitoring & SIEM Fundamentals | 11 |
+| Introduction to Threat Hunting & Hunting With Elastic | 6 |
+| Windows Event Logs & Finding Evil | 6 |
+| Understanding Log Sources & Investigating with Splunk | 6 |
+| Working with IDS/IPS | 11 |
+| Introduction to Malware Analysis | 9 |
+| Intermediate Network Traffic Analysis | 18 |
+| Detecting Windows Attacks with Splunk | 23 |
+| YARA & Sigma for SOC Analysts | 11 |
+| Introduction to Digital Forensics | 8 |
+| User Behavior Forensics | 21 |
+| Active Directory Hardening - Recon & Initial Access | 8 |
+| AI Defense | 21 |
+| AWS Forensics | 9 |
+| Threat Hunting with Email Security | 6 |
+| Threat Hunting and IR with XDR/EDR | 5 |
+| Advanced Linux Forensics | 8 |
+| Introduction to Detection Engineering | 29 |
+
+</details>
+
+<details>
+<summary><strong>Combined Offensive & Defensive Training (3)</strong></summary>
+
+| Completed module | Sections |
+|---|---:|
+| Windows Attacks & Defense | 16 |
+| Intro to Academy's Purple Modules | 14 |
+| Detection & OpSec Cyber Range | 9 |
+
+</details>
+
+<details>
+<summary><strong>General Foundations (18)</strong></summary>
+
+| Completed module | Sections |
+|---|---:|
+| Intro to Academy | 8 |
+| Linux Fundamentals | 30 |
+| Introduction to Bash Scripting | 10 |
+| Introduction to Networking | 21 |
+| Web Requests | 8 |
+| Introduction to Active Directory | 16 |
+| Introduction to Web Applications | 17 |
+| Intro to Network Traffic Analysis | 15 |
+| Introduction to Python 3 | 14 |
+| Penetration Testing Process | 15 |
+| Documentation & Reporting | 8 |
+| Introduction to Windows Command Line | 23 |
+| Android Fundamentals | 20 |
+| Security Incident Reporting | 5 |
+| Network Foundations | 12 |
+| Fundamentals of AI | 24 |
+| Applications of AI in InfoSec | 25 |
+| Introduction to Information Security | 24 |
+
+</details>
+
+<details>
+<summary><strong>Authorized Offensive Security Training (43)</strong></summary>
+
+| Completed module | Sections |
+|---|---:|
+| Network Enumeration with Nmap | 12 |
+| Cracking Passwords with Hashcat | 14 |
+| File Inclusion | 11 |
+| File Transfers | 10 |
+| Kerberos Attacks | 23 |
+| SQL Injection Fundamentals | 17 |
+| Using the Metasploit Framework | 15 |
+| Linux Privilege Escalation | 28 |
+| Attacking Web Applications with Ffuf | 13 |
+| Login Brute Forcing | 13 |
+| SQLMap Essentials | 11 |
+| Windows Privilege Escalation | 33 |
+| Getting Started | 23 |
+| Cross-Site Scripting (XSS) | 10 |
+| Vulnerability Assessment | 17 |
+| Command Injections | 12 |
+| Using Web Proxies | 15 |
+| Footprinting | 21 |
+| Attacking Common Applications | 33 |
+| Shells & Payloads | 17 |
+| Attacking Common Services | 19 |
+| Web Attacks | 18 |
+| File Upload Attacks | 11 |
+| Active Directory Enumeration & Attacks | 36 |
+| Information Gathering - Web Edition | 19 |
+| Server-side Attacks | 19 |
+| Password Attacks | 26 |
+| Pivoting, Tunneling, and Port Forwarding | 18 |
+| Web Service & API Attacks | 13 |
+| Attacking Enterprise Networks | 14 |
+| Attacking Wi-Fi Protected Setup (WPS) | 13 |
+| DACL Attacks I | 7 |
+| DACL Attacks II | 9 |
+| Attacking GraphQL | 9 |
+| Android Application Malware Analysis | 7 |
+| Introduction to Red Teaming AI | 11 |
+| Prompt Injection Attacks | 12 |
+| AI Data Attacks | 25 |
+| LLM Output Attacks | 14 |
+| Wi-Fi Password Cracking Techniques | 16 |
+| Attacking AI - Application and System | 14 |
+| AI Evasion - Foundations | 12 |
+| AI Evasion - First-Order Attacks | 23 |
+
+</details>
+
+**Scope:** Academy training accomplishments do not indicate certification exam passes, production compromises or paid penetration-testing experience. The student transcript and account identifiers remain private.
 
 ---
 
