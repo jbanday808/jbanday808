@@ -141,7 +141,7 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 
 #### 🛡️ Active Top Secret/SCI Clearance
 #### 🏅 Top 1% on Hack The Box Academy
-#### 🎯 689 Hack The Box Academy training targets compromised (authorized lab activity)
+#### 🎯 Targets compromised: 689
 #### 📚 Completed 6 Hack The Box Academy learning paths and 84 individual modules
 #### ✅ Completed 1,291 sections across fully completed Academy modules
 #### 🎉 Completed [Introduction to Detection Engineering](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet) at HTB Academy (29/29 sections, December 28, 2026)
