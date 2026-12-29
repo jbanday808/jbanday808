@@ -8,6 +8,7 @@
 ![CNDA](https://img.shields.io/badge/EC--Council-CNDA-green?style=for-the-badge)
 ![ITIL v4](https://img.shields.io/badge/ITIL-v4-purple?style=for-the-badge)
 ![Hack The Box Academy](https://img.shields.io/badge/Hack%20The%20Box%20Academy-Top%201%25-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
+[![HTB Academy Detection Engineering](https://img.shields.io/badge/HTB%20Academy-Detection%20Engineering%20%7C%2029%2F29-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)
 ![AWS Cloud](https://img.shields.io/badge/Cloud-AWS-orange?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Microsoft Sentinel](https://img.shields.io/badge/Microsoft-Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
@@ -53,14 +54,17 @@ My RHEL 10 Elastic Security lab uses Elastic Agent, Elastic Defend, Logstash, El
 
 My three-VM RHEL 10.2 Splunk lab covers Windows and Linux telemetry, SPL hunts, and cloud identity. [TraceVector](https://tracevector.jamesbanday.chatgpt.site/) pairs ten synthetic investigations with ten lab follow-up guides. Live telemetry, secure LDAP, and sensor deployment require separate validation.
 
+I completed all **29 sections of Hack The Box Academy's Introduction to Detection Engineering** module on December 28, 2026. My [Detection Engineering Cheat Sheet](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet) documents the defensive lessons, Windows telemetry analysis, Ghidra terminology, evidence-validation practices and an illustrative end-to-end alert fine-tuning workflow.
+
 My goal is to make investigations repeatable and their findings clear.
 
-### Start with my latest incident response and threat hunting work
+### Start with my latest detection engineering, incident response and threat hunting work
 
 [Complete cybersecurity portfolio](https://github.com/jbanday808/apt-threat-hunting-public) · [Threat Hunting](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt) · [Static Analysis](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/static-analysis) · [Dynamic Analysis](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/dynamic-analysis) · [Reverse Engineering](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/reverse-engineering) · [Detection Engineering](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering) · [Digital Forensics](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/digital-forensics) · [Incident Response](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/incident-response)
 
 | Case study | What it demonstrates |
 |---|---|
+| **[Detection Engineering Cheat Sheet](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)** | Completed HTB Academy's 29-section Introduction to Detection Engineering module; published a 20-section defensive reference with Splunk, Sysmon, ETW-TI, MITRE frameworks, a Ghidra glossary, 19 Windows API examples, 16 publication-safe screenshots and an eight-step illustrative alert fine-tuning workflow. |
 | **[Proactive Threat Hunt Correlation / MITRE ATT&CK Navigator](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation)** | Automated comparison of 31 mapped techniques across 10 hunts with a [Python correlation script](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/proactive-threat-hunt-correlation/correlate_hunts.py), ready-to-use layers and evidence links. |
 | **[Patchwork / QuasarRAT proactive threat hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/patchwork)** | Ghidra, Sysmon, Noriben, Defender XDR, eight KQL searches, exact-sample YARA and incident response. 47 sanitized evidence figures. |
 | **[WannaCry ransomware analysis](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/wannacry)** | Ghidra, Sysmon, Noriben, Defender, YARA, SPL, Autopsy and The Sleuth Kit. 56 evidence figures; no successful ransomware execution confirmed. |
@@ -76,7 +80,9 @@ These projects distinguish authorized training and lab activity from professiona
 
 ---
 
-# Recent Threat-Hunting Work (November–December 2026)
+# Recent Threat Hunting & Detection Engineering Work (November–December 2026)
+
+- **[Introduction to Detection Engineering (December 28)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet):** Completed all 29 sections of the Hack The Box Academy module. Published a beginner-friendly 20-section defensive guide covering MITRE ATT&CK, CAR, D3FEND, Summiting the Pyramid, Splunk SPL, Sysmon, ETW-TI, Ghidra and evidence correlation. The guide includes 19 Windows API examples, 16 publication-safe screenshots, an eight-step alert fine-tuning example and a review checklist. Training completion, not a professional certification or production detection claim.
 
 - **[Automated proactive threat hunt correlation (December 27)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation):** Mapped 31 unique ATT&CK techniques across 10 documented threat hunts using MITRE ATT&CK Enterprise Navigator. Web Protocols (T1071.001) was the most shared mapped technique, appearing in four hunts. Published a [Python automation script](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/proactive-threat-hunt-correlation/correlate_hunts.py) that adds completed hunts, prevents duplicate counting and regenerates the color-coded matrix. Validated all 31 scores against the original correlation. The project also includes ready-to-use layers, a correlation CSV and 20 supporting evidence screenshots. Scores identify overlap for detection planning, not confirmed compromises or severity.
 
@@ -136,6 +142,8 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 #### 🏅 Top 1% on Hack The Box Academy
 #### 🎯 662 Hack The Box targets compromised
 #### 📚 Completed 6 Hack The Box Academy learning paths
+#### 🎉 Completed [Introduction to Detection Engineering](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet) at HTB Academy (29/29 sections, December 28, 2026)
+#### 🏅 Earned six Microsoft Applied Skills credentials through assessed hands-on exercises (October–November 2026)
 #### 🤖 Built 10+ enterprise cybersecurity and AI security projects
 #### 🔍 Documented isolated-lab malware investigations with evidence, detection content, and incident reports
 #### 🧪 Published TraceVector with 10 synthetic guided investigations and 30 practice steps
@@ -211,6 +219,8 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 - Security Reporting
 - Case Documentation
 - Audit-Ready Evidence
+- Alert Fine-Tuning, Detection Validation, and False-Positive Review
+- Windows Event and Process Identity Correlation
 
 ## 🔎 Security Platforms and Tools
 
@@ -236,8 +246,9 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 - Trivy
 - Process Monitor
 - Sysmon
+- Event Tracing for Windows (ETW) and ETW-TI (historical telemetry analysis)
 - Noriben
-- Ghidra
+- Ghidra (static inspection, imports, symbols, and decompiled code review)
 - IDA Pro
 - Autopsy and The Sleuth Kit
 - dnSpy
@@ -254,6 +265,7 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 - Elasticsearch Query Language (ES|QL)
 - STIX 2.1
 - MITRE ATT&CK and ATT&CK Navigator (cross-hunt correlation)
+- MITRE Cyber Analytics Repository (CAR), D3FEND and Summiting the Pyramid
 - Indicators of Compromise
 - Behavioral Watchlists
 - Threat-Intelligence Import and Validation
@@ -332,6 +344,7 @@ I use isolated labs to practice verifying evidence, reconstructing activity, and
 
 | Project | Description |
 |---|---|
+| 🎯 **[Detection Engineering Cheat Sheet](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)** | Completed HTB Academy module; 20-section defensive learning reference, Ghidra API glossary, 16 publication-safe screenshots, practical Splunk investigation examples and illustrative alert fine-tuning methodology. |
 | 🛡️ **[Proactive Threat Hunt Correlation / MITRE ATT&CK Navigator](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation)** | Python automation for 10 documented hunts and 31 mapped techniques; one-command updates, validated scores and beginner-friendly instructions. [View script](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/proactive-threat-hunt-correlation/correlate_hunts.py). |
 | 🛡️ **[Patchwork / QuasarRAT Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/patchwork)** | Static and recorded dynamic evidence, Ghidra, YARA, Defender KQL, incident response and recovery validation. |
 | 🔎 **[WannaCry Malware Analysis and Digital Forensics](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware/wannacry)** | Ghidra, YARA, SPL, Defender and forensic file recovery; no confirmed ransomware execution. |
@@ -474,7 +487,7 @@ The repo documents offline checks. Live collection, Windows forwarding, secure L
 
 # Currently Building
 
-- **[Detection Engineering Cheat Sheet (In Progress)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet):** Developing a beginner-friendly defensive reference while studying the Introduction to Detection Engineering module at Hack The Box Academy. Covers attacker behavior mapping, Windows telemetry, Python, PowerShell, Anaconda, Frida and troubleshooting.
+- **[Detection Engineering Cheat Sheet (Module Completed)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet):** Completed the 29-section HTB Academy module. Maintaining the beginner-friendly defensive reference, Ghidra function glossary, Windows telemetry examples, evidence checks and alert review model.
 - **[Splunk Threat Hunting Lab / TraceVector](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting):** Maintaining the synthetic analyst exercises and validating live endpoint, syslog, and network coverage separately.
 - **[HashWhisker Proactive Threat Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/hashwhisker):** The exact-checksum hunt is documented. Next, verify one benign connection end to end before repeating the network search.
 - **[Digital Forensics Labs](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/digital-forensics):** Building beginner-friendly Windows and Linux investigations with checksum checkpoints, sanitized evidence, and incident reports.
@@ -491,6 +504,25 @@ The repo documents offline checks. Live collection, Windows forwarding, secure L
 - Certified Network Defense Architect
 - CompTIA Security+
 - ITIL 4 Foundation
+
+## 🏅 Microsoft Applied Skills
+
+Completed six Microsoft-assessed hands-on skills during October–November 2026, listed separately from role-based certifications.
+
+| Credential | Focus |
+|---|---|
+| Defend against cyberthreats with Microsoft Defender XDR | Threat investigation and response |
+| Get started with identities and access using Microsoft Entra | Identity and access management |
+| Implement security through a pipeline using Azure DevOps | Secure software delivery |
+| Secure AI solutions in the cloud | Cloud AI security |
+| Create and manage automated processes by using Power Automate | Workflow automation |
+| Accelerate AI-assisted development by using GitHub Copilot | AI-assisted software development |
+
+## 📚 Recent Training Completion
+
+- **[Hack The Box Academy – Introduction to Detection Engineering](https://academy.hackthebox.com/course/preview/introduction-to-detection-engineering):** Completed all 29 sections on December 28, 2026 (HST). [View the defensive study reference](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet).
+
+Applied Skills and Academy training milestones represent assessed learning and authorized practical exercises, not additional professional certifications or claims of production deployment.
 
 ---
 
