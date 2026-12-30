@@ -26,8 +26,6 @@
 
 ## Proactive Threat Hunting | Digital Forensics & Incident Response (DFIR) | Malware Analysis & Reverse Engineering | Detection Engineering
 
-**Active Top Secret/SCI Clearance**
-
 ---
 
 ## About Me
