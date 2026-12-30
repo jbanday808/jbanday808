@@ -81,6 +81,23 @@ My goal is to make investigations repeatable and their findings clear.
 
 These projects distinguish authorized training and lab activity from professional incident response experience.
 
+### Microsoft Defender XDR – Alert and incident classification
+
+Classification records the analyst's conclusion about a detection. Determination adds a more specific reason. Both differ from severity (possible impact) and priority (investigation urgency).
+
+| Classification | Meaning | Determination options observed in Defender | Simple example |
+|---|---|---|---|
+| **Not set** | Investigation outcome has not been recorded. | None | A new alert awaits analyst review. |
+| **True Positive** | Evidence confirms a genuine security threat. | Multi-Staged Attack, Malware, Malicious User Activity, Unwanted Software, Phishing, Compromised Account, Other | Evidence confirms an unauthorized malicious file on a computer. |
+| **Benign Positive** | A valid detection corresponds to verified, authorized activity. | Security Testing, Confirmed Activity, Line of Business Application, Other | An approved security exercise triggers an accurate alert. |
+| **False Positive** | Investigation establishes an incorrect or misleading detection, or the available data cannot support a conclusion under the selected determination. | Not Malicious, Insufficient Data, Other | A trusted application is incorrectly flagged. Insufficient Data records an evidence gap, not proof of harmless activity. |
+
+**Case study:** [Case 5 – Suspicious Endpoint Activity](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-suspicious-endpoint-activity/incident-report.md) was recorded as Benign Positive – Security Testing following the authorized lab investigation. The exact detection trigger remains unverified. Classification does not independently prove recovery or justify suppressing future alerts.
+
+**Why it matters:** Accurate classification supports meaningful incident reporting, evidence-driven decisions and better detection quality. Review the evidence before selecting a classification or determination.
+
+[Microsoft Learn – Manage incident cases](https://learn.microsoft.com/en-us/defender-xdr/manage-incident-cases) · [Microsoft Learn – Classification and determination values](https://learn.microsoft.com/en-us/defender-xdr/api-incident)
+
 ---
 
 # Recent Threat Hunting & Detection Engineering Work (November–December 2026)
