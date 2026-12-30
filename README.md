@@ -89,7 +89,7 @@ Portfolio projects use authorized lab or public-research evidence; no production
 
 ## Certifications & Applied Skills
 
-**Active Top Secret/SCI clearance** · CompTIA Security+ · CEH · CNDA · ITIL 4 Foundation
+CompTIA Security+ · CEH · CNDA · ITIL 4 Foundation
 
 **Microsoft Applied Skills (6):** Defender XDR, Microsoft Entra, Azure DevOps security, cloud AI security, Power Automate and GitHub Copilot.
 
