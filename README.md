@@ -86,7 +86,8 @@ Portfolio projects use authorized lab or public-research evidence; no production
 |---|---|
 | Detection & SOC | Splunk SPL, Microsoft Defender XDR, Sentinel KQL, Elastic, Sysmon, YARA, Sigma, MITRE ATT&CK |
 | Network & DFIR | Trellix EDR, Cisco FMC, Zeek, Suricata, Wireshark, TheHive, Autopsy, Volatility, The Sleuth Kit |
-| Malware analysis | Ghidra, IDA Pro, WinDbg (training), static and recorded dynamic analysis |
+| Malware analysis | Static and recorded dynamic analysis, file identification, behavioral evidence review |
+| Reverse engineering | Ghidra, IDA Pro, WinDbg (training), program structure, imports, symbols and decompiler review |
 | Cloud & automation | AWS, Azure, Entra ID, Kubernetes, Terraform, Docker, Python, PowerShell, GitHub Actions |
 | Security governance | Active Directory, IAM, Nessus/ACAS, NIST RMF, DISA STIG, Zero Trust |
 
