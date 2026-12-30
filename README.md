@@ -30,16 +30,23 @@
 
 ---
 
+## 🏆 Hack The Box Academy – Accomplishments
+
+- 🏅 **Top 1%** | **Prodigy** | Level **80**
+- 🎯 **Targets compromised: 689** (authorized lab activity)
+- 📚 **84 completed modules**, **6 completed learning paths**, **1,291 completed sections**
+- 🎉 **Introduction to Detection Engineering – Completed!** (29/29 sections, December 28, 2026)
+- 🚀 Detection Engineer path / CDEP preparation: **19.2% in progress** on December 28, 2026
+
+[Completed module inventory and learning paths](https://github.com/jbanday808/jbanday808/blob/e71ddedb7815ae175d42500a329a183e0296fbb8/README.md#-hack-the-box-academy--training-accomplishments)
+
+Rank and counts reflect December 28–29, 2026 records.
+
+---
+
 ## About Me
 
 Cybersecurity professional with 9+ years supporting DoD IT and cyber defense, including six years in SOC and network defense roles. I focus on actionable detections, evidence-based investigations, incident response and clear reporting for leadership.
-
-**Professional accomplishments:**
-
-- Led and mentored six SOC analysts.
-- Fine-tuned 5+ Splunk detection rules.
-- Assessed 500+ devices through Nessus/ACAS credentialed scans.
-- Authored 14 systems administration SOPs.
 
 ## 🛡️ Latest Incident Response – Microsoft Defender XDR
 
@@ -72,17 +79,6 @@ Reviewed **45 alert records across four authorized lab cases** and documented **
 
 Portfolio projects use authorized lab or public-research evidence; no production compromise or deployment is claimed by lab results alone.
 
-## 🏆 Hack The Box Academy – Accomplishments
-
-- 🏅 **Top 1%** | **Prodigy** | Level **80**
-- 🎯 **Targets compromised: 689** (authorized lab activity)
-- 📚 **84 completed modules**, **6 completed learning paths**, **1,291 completed sections**
-- 🎉 **Introduction to Detection Engineering – Completed!** (29/29 sections, December 28, 2026)
-- 🚀 Detection Engineer path / CDEP preparation: **19.2% in progress** on December 28, 2026
-
-[Completed module inventory and learning paths](https://github.com/jbanday808/jbanday808/blob/e71ddedb7815ae175d42500a329a183e0296fbb8/README.md#-hack-the-box-academy--training-accomplishments)
-
-Rank and counts reflect December 28–29, 2026 records.
 
 ## Technical Skills
 
