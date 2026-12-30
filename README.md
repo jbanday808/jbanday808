@@ -26,13 +26,9 @@
 
 ## Proactive Threat Hunting | Digital Forensics & Incident Response (DFIR) | Malware Analysis & Reverse Engineering | Detection Engineering
 
----
-
 ## About Me
 
 Cybersecurity professional with an **active Top Secret/SCI clearance** and 9+ years of DoD IT experience, backed by professional certifications and hands-on cybersecurity projects. Focused on detection engineering, threat hunting, incident response and digital forensics.
-
----
 
 ## 🏆 Hack The Box Academy – Accomplishments
 
