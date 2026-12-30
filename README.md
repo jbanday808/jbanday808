@@ -66,6 +66,7 @@ My goal is to make investigations repeatable and their findings clear.
 | Case study | What it demonstrates |
 |---|---|
 | **[Microsoft Defender XDR – Case 3: Multiple Threat Families](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-lab-alert-triage/incident-report.md)** | Authorized lab investigation: reconciled 40 alerts and 69 prevented file evidence entries; verified one quarantine action and documented severity, priority scoring, response milestones and reported closure. |
+| **[Microsoft Defender XDR – Case 4: Compromised Device (Attack Disruption)](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-attack-disruption/incident-report.md)** | Reviewed confirmed automatic endpoint isolation, Suspicious Activity category, High severity, automatic closure and the unset classification. |
 | **[Microsoft Defender XDR – Case 5: Suspicious Endpoint Activity](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-suspicious-endpoint-activity/incident-report.md)** | Reviewed two High severity alerts, confirmed the recorded closure and Benign Positive – Security Testing determination, and documented endpoint containment context, VM decommissioning and evidence limitations. |
 | **[Detection Engineering Cheat Sheet](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)** | Completed HTB Academy's 29-section Introduction to Detection Engineering module; published a 20-section defensive reference with Splunk, Sysmon, ETW-TI, MITRE frameworks, a Ghidra glossary, 19 Windows API examples, 16 publication-safe screenshots and an eight-step illustrative alert fine-tuning workflow. |
 | **[Proactive Threat Hunt Correlation / MITRE ATT&CK Navigator](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation)** | Automated comparison of 31 mapped techniques across 10 hunts with a [Python correlation script](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/threat-hunt/proactive-threat-hunt-correlation/correlate_hunts.py), ready-to-use layers and evidence links. |
@@ -83,7 +84,9 @@ These projects distinguish authorized training and lab activity from professiona
 
 ### Microsoft Defender XDR – Alert and incident classification
 
-Classification records the analyst's conclusion about a detection. Determination adds a more specific reason. Both differ from severity (possible impact) and priority (investigation urgency).
+Classification records the analyst's conclusion about a detection. Determination adds a more specific reason. Both differ from severity (possible impact), priority (investigation urgency), and incident category (type of activity). For example, [Case 4](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-attack-disruption/incident-report.md) has the category SuspiciousActivity but the classification Not Set.
+
+[Case 3 screenshot](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-lab-alert-triage/incident-report.md#figure-05--case-details-and-saved-closing-notes) · [Case 5 screenshots](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-suspicious-endpoint-activity/incident-report.md#case-details--supporting-screenshots)
 
 | Classification | Meaning | Determination options observed in Defender | Simple example |
 |---|---|---|---|
