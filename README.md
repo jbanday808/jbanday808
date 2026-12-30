@@ -1,10 +1,34 @@
 # Hi, I'm James Banday 👋
 
-**Detection Engineering | Threat Hunting | Incident Response | Digital Forensics**
+<p align="left">
 
-![TS/SCI](https://img.shields.io/badge/Clearance-Top%20Secret%2FSCI-red?style=for-the-badge)
-![Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=for-the-badge)
-![HTB Academy](https://img.shields.io/badge/Hack%20The%20Box%20Academy-Top%201%25-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
+![Top Secret/SCI](https://img.shields.io/badge/Clearance-Top%20Secret%2FSCI-red?style=for-the-badge)
+![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=for-the-badge&logo=comptia&logoColor=white)
+![CEH](https://img.shields.io/badge/EC--Council-CEH-blue?style=for-the-badge)
+![CNDA](https://img.shields.io/badge/EC--Council-CNDA-green?style=for-the-badge)
+![ITIL v4](https://img.shields.io/badge/ITIL-v4-purple?style=for-the-badge)
+![Hack The Box Academy](https://img.shields.io/badge/Hack%20The%20Box%20Academy-Top%201%25-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
+![HTB Academy learning progress](https://img.shields.io/badge/HTB%20Academy-84%20Modules%20%7C%206%20Paths-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
+[![HTB Academy Detection Engineering](https://img.shields.io/badge/HTB%20Academy-Detection%20Engineering%20%7C%2029%2F29-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)
+![AWS Cloud](https://img.shields.io/badge/Cloud-AWS-orange?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Microsoft Sentinel](https://img.shields.io/badge/Microsoft-Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Elastic Security](https://img.shields.io/badge/Elastic-Security-005571?style=for-the-badge&logo=elastic&logoColor=white)
+![Splunk](https://img.shields.io/badge/SIEM-Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-IaC-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-EKS-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub-Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Automation-FFD43B?style=for-the-badge&logo=python&logoColor=black)
+![YARA](https://img.shields.io/badge/Detection-YARA-8A2BE2?style=for-the-badge)
+![KQL](https://img.shields.io/badge/Threat%20Hunting-KQL-00A4EF?style=for-the-badge)
+
+</p>
+
+## Proactive Threat Hunting | Digital Forensics & Incident Response (DFIR) | Malware Analysis & Reverse Engineering | Detection Engineering
+
+**Active Top Secret/SCI Clearance**
+
+---
 
 ## About Me
 
