@@ -30,6 +30,12 @@
 
 ---
 
+## About Me
+
+Cybersecurity professional with 9+ years of DoD IT experience, backed by professional certifications and hands-on cybersecurity projects. Focused on detection engineering, threat hunting, incident response and digital forensics.
+
+---
+
 ## 🏆 Hack The Box Academy – Accomplishments
 
 - 🏅 **Top 1%** | **Prodigy** | Level **80**
@@ -43,10 +49,6 @@
 Rank and counts reflect December 28–29, 2026 records.
 
 ---
-
-## About Me
-
-Cybersecurity professional with 9+ years of DoD IT experience, backed by professional certifications and hands-on cybersecurity projects. Focused on detection engineering, threat hunting, incident response and digital forensics.
 
 ## 🛡️ Latest Incident Response – Microsoft Defender XDR
 
