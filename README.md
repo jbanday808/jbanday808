@@ -106,5 +106,3 @@ Detection Engineer | Senior SOC Analyst | Threat Hunter | Incident Response Anal
 ## Let's Connect
 
 [LinkedIn](https://www.linkedin.com/in/james-allen-morta-banday-62a391128/) · [GitHub](https://github.com/jbanday808) · [Email](mailto:jamesbanday1@gmail.com)
-
-[Detailed portfolio, training and project archive](https://github.com/jbanday808/jbanday808/blob/e71ddedb7815ae175d42500a329a183e0296fbb8/README.md)
