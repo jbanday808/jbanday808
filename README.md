@@ -10,6 +10,7 @@
 ![Hack The Box Academy](https://img.shields.io/badge/Hack%20The%20Box%20Academy-Top%201%25-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
 ![HTB Academy learning progress](https://img.shields.io/badge/HTB%20Academy-84%20Modules%20%7C%206%20Paths-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
 [![HTB Academy Detection Engineering](https://img.shields.io/badge/HTB%20Academy-Detection%20Engineering%20%7C%2029%2F29-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)
+[![HTB Academy WinDbg](https://img.shields.io/badge/HTB%20Academy-WinDbg%20Completed-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)
 ![AWS Cloud](https://img.shields.io/badge/Cloud-AWS-orange?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Microsoft Sentinel](https://img.shields.io/badge/Microsoft-Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
@@ -35,12 +36,13 @@ Cybersecurity professional with an **active Top Secret/SCI clearance** and 9+ ye
 - 🏅 **Top 1%** | **Prodigy** | Level **80**
 - 🎯 **Targets compromised: 689** (authorized lab activity)
 - 📚 **84 completed modules**, **6 completed learning paths**, **1,291 completed sections**
+- 🎉 **[Introduction to Dynamic Analysis with WinDbg – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)** (December 30, 2026 HST; +200 HTB points)
 - 🎉 **Introduction to Detection Engineering – Completed!** (29/29 sections, December 28, 2026)
 - 🚀 Detection Engineer path / CDEP preparation: **19.2% in progress** on December 28, 2026
 
 [Completed module inventory and learning paths](https://github.com/jbanday808/jbanday808/blob/e71ddedb7815ae175d42500a329a183e0296fbb8/README.md#-hack-the-box-academy--training-accomplishments)
 
-Rank and counts reflect December 28–29, 2026 records.
+Rank and cumulative counts reflect December 28–29, 2026 records; the WinDbg completion is a later verified milestone.
 
 ---
 
@@ -61,6 +63,7 @@ Reviewed **45 alert records across four authorized lab cases** and documented **
 
 | Project | Accomplishment |
 |---|---|
+| [WinDbg Dynamic Analysis Guide](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md) | Completed HTB Academy module; documented Time Travel Debugging (TTD), memory and process analysis, recorded evidence correlation, and troubleshooting in a 16-section beginner-friendly guide. |
 | [Detection Engineering Cheat Sheet](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet) | Completed 29/29 HTB Academy sections; alert fine-tuning model, Ghidra reference, Windows telemetry and detection validation. |
 | [SPL Query Catalog](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/spl-query-catalog.md) | 35 documented query file links for defensive investigation and telemetry validation. |
 | [MITRE ATT&CK Threat Hunt Correlation](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation) | 31 mapped techniques across 10 documented hunts; Python correlation automation. |
@@ -95,7 +98,7 @@ CompTIA Security+ · CEH · CNDA · ITIL 4 Foundation
 
 ## Currently Building
 
-- HTB Academy Detection Engineer path; Introduction to Dynamic Analysis with WinDbg in progress.
+- HTB Academy Detection Engineer path / CDEP preparation; WinDbg module completed and documented.
 - Detection validation, SIEM telemetry verification and incident reporting.
 - AI-assisted security operations with human analyst review.
 
