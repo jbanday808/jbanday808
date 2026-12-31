@@ -36,9 +36,9 @@ Cybersecurity professional with an **active Top Secret/SCI clearance** and 9+ ye
 - 🏅 **Top 1%** | **Prodigy** | Level **81**
 - 🎯 **Targets compromised: 710** (authorized lab activity)
 - 📚 **84 completed modules**, **6 completed learning paths**, **1,291 completed sections**
-- 🎉 **[Introduction to Dynamic Analysis with WinDbg – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)** (December 30, 2026 HST; +200 HTB points)
-- 🎉 **Introduction to Detection Engineering – Completed!** (29/29 sections, December 28, 2026)
-- 🚀 Detection Engineer path / CDEP preparation: **19.2% in progress** on December 28, 2026
+- 🎉 **[Introduction to Dynamic Analysis with WinDbg – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)** (30/30 exercises, December 30, 2026 HST; +200 HTB points) · [HTB achievement](https://academy.hackthebox.com/achievement/865385/300) · [Completion screenshot](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/screenshots/01_windbg_module_completion.png)
+- 🎉 **[Introduction to Detection Engineering – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)** (29/29 sections, December 28, 2026)
+- 🚀 Detection Engineer path / CDEP preparation: **28.8% in progress** on December 30, 2026 HST
 
 [Completed module inventory and learning paths](https://github.com/jbanday808/jbanday808/blob/e71ddedb7815ae175d42500a329a183e0296fbb8/README.md#-hack-the-box-academy--training-accomplishments)
 
