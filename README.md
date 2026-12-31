@@ -90,6 +90,10 @@ Portfolio projects use authorized lab or public-research evidence; no production
 | Cloud & automation | AWS, Azure, Entra ID, Kubernetes, Terraform, Docker, Python, PowerShell, GitHub Actions |
 | Security governance | Active Directory, IAM, Nessus/ACAS, NIST RMF, DISA STIG, Zero Trust |
 
+## Professional Development
+
+- **HTB Academy – Introduction to Dynamic Analysis with WinDbg** | December 30, 2026 (HST) | **8 hours** of professional development; completed 30/30 exercises. Practiced Windows debugging, Time Travel Debugging (TTD), process and memory analysis, and corroborating recorded evidence. [Portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md).
+
 ## Certifications & Applied Skills
 
 CompTIA Security+ · CEH · CNDA · ITIL 4 Foundation
