@@ -33,8 +33,8 @@ Cybersecurity professional with an **active Top Secret/SCI clearance** and 9+ ye
 
 ## 🏆 Hack The Box Academy – Accomplishments
 
-- 🏅 **Top 1%** | **Prodigy** | Level **80**
-- 🎯 **Targets compromised: 689** (authorized lab activity)
+- 🏅 **Top 1%** | **Prodigy** | Level **81**
+- 🎯 **Targets compromised: 710** (authorized lab activity)
 - 📚 **84 completed modules**, **6 completed learning paths**, **1,291 completed sections**
 - 🎉 **[Introduction to Dynamic Analysis with WinDbg – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)** (December 30, 2026 HST; +200 HTB points)
 - 🎉 **Introduction to Detection Engineering – Completed!** (29/29 sections, December 28, 2026)
@@ -42,7 +42,7 @@ Cybersecurity professional with an **active Top Secret/SCI clearance** and 9+ ye
 
 [Completed module inventory and learning paths](https://github.com/jbanday808/jbanday808/blob/e71ddedb7815ae175d42500a329a183e0296fbb8/README.md#-hack-the-box-academy--training-accomplishments)
 
-Rank and cumulative counts reflect December 28–29, 2026 records; the WinDbg completion is a later verified milestone.
+Ranking and target count reflect the December 31, 2026 HTB Academy transcript; Level 81 is confirmed by the latest rank screenshot. Module and section totals reflect December 28–29, 2026 records.
 
 ---
 
