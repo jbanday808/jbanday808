@@ -96,7 +96,9 @@ Portfolio projects use authorized lab or public-research evidence; no production
 
 - **HTB Academy – Introduction to Detection Engineering** | December 28, 2026 (HST) | **8 hours** of professional development; completed 29/29 sections and 94/94 exercises. Practiced detection design, Windows telemetry analysis, alert tuning, and validation. [Portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet).
 
-**Total documented professional development: 16 hours.**
+- **HTB Academy – Process Injection Attacks and Detection (Defensive)** | December 30, 2026 (HST) | **8 additional hours** of professional development; module in progress. Studied thread and APC injection concepts, Windows telemetry, and detection evidence correlation.
+
+**Total documented professional development: 24 hours.**
 
 ## Certifications & Applied Skills
 
