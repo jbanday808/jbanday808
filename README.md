@@ -1,4 +1,4 @@
-# Hi, I'm James Banday 👋
+### Hi, I'm James Banday 👋
 
 ![Top Secret/SCI](https://img.shields.io/badge/Clearance-Top%20Secret%2FSCI-red?style=for-the-badge)
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=for-the-badge&logo=comptia&logoColor=white)
@@ -9,7 +9,7 @@
 
 **Detection Engineer | Senior SOC Analyst | Threat Hunter | Incident Response Analyst | Cloud Security | Reverse Engineer**
 
-## About Me
+#### About Me
 
 Cybersecurity professional in Hawaii with an **active Top Secret/SCI clearance** and **9+ years of DoD IT experience**, including USINDOPACOM and Fort Shafter support. Experienced in 24/7 SOC operations, threat hunting, incident response, detection engineering and multi-source log analysis.
 
@@ -19,20 +19,20 @@ Cybersecurity professional in Hawaii with an **active Top Secret/SCI clearance**
 
 **[Explore my complete cybersecurity portfolio](https://github.com/jbanday808/apt-threat-hunting-public) · [Detailed portfolio and accomplishments](PROFILE-DETAILS.md)**
 
-## 🏅 GitHub Achievements
+#### 🏅 GitHub Achievements
 
 - **Pull Shark x3 (Silver):** 128 merged pull requests milestone (December 31, 2026 HST).
 - [EKS offline triage and incident reporting, PR #5](https://github.com/jbanday808/ai-powered-threat-detection-platform/pull/5): all seven checks passed and review findings resolved.
 - [GitHub Docs contribution](https://github.com/github/docs/pull/47524): JavaScript API retry example; 11 offline tests passed. Draft PR submitted, not yet merged as last documented.
 
-## 🏆 Hack The Box Academy – Accomplishments
+#### 🏆 Hack The Box Academy – Accomplishments
 
 - **Top 1% | Prodigy | Level 81**; 710 targets compromised in authorized labs.
 - **84 modules | 6 learning paths | 1,291 sections** completed (December 2026 records).
 - [Detection Engineering](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet): 29/29 sections, 94/94 exercises.
 - [Dynamic Analysis with WinDbg](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md): 30/30 exercises. Detection Engineer / CDEP path: **28.8%** in progress as of December 30, 2026.
 
-## 🎯 Featured Projects
+#### 🎯 Featured Projects
 
 - **[AI-Powered EKS Threat Detection & Incident Response](https://github.com/jbanday808/ai-powered-threat-detection-platform):** v0.1.0 portfolio release; 11 release tests, 37 current regression checks and 7 passing PR #5 checks. [Five-minute reviewer guide](https://github.com/jbanday808/ai-powered-threat-detection-platform/blob/main/docs/tester-guide.md) (no AWS deployment required).
 - **[Proactive Threat Hunt Correlation | MITRE ATT&CK](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation):** Python automation correlates **12 investigations and 39 unique techniques**. [SOC337 phishing](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/soc337-lazarus-phishing/incident-report.md) and [SOC343 WinRAR](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/soc343-winrar-zero-day/incident-report.md) achieved **100% simulator success** (scores 25 and 40).
@@ -42,7 +42,7 @@ Cybersecurity professional in Hawaii with an **active Top Secret/SCI clearance**
 
 Portfolio projects use authorized lab or public-research evidence; lab results do not establish a production compromise or deployment.
 
-## Technical Skills
+#### Technical Skills
 
 - **Detection & SOC:** Splunk SPL, Microsoft Sentinel KQL, Defender XDR, Elastic, Sysmon, YARA, Sigma, MITRE ATT&CK
 - **Network & DFIR:** Trellix EDR, Cisco FMC, Zeek, Suricata, Wireshark, TheHive, Autopsy, Volatility
@@ -50,12 +50,12 @@ Portfolio projects use authorized lab or public-research evidence; lab results d
 - **Security governance:** IAM, Nessus/ACAS, NIST RMF, DISA STIG, Zero Trust
 - **Malware analysis:** Ghidra, IDA Pro, WinDbg (training), static and dynamic evidence analysis
 
-## Certifications & Applied Skills
+#### Certifications & Applied Skills
 
 **CompTIA Security+ CE · CEH · CNDA · ITIL 4 Foundation**
 
 Microsoft Applied Skills (6): Defender XDR, Entra, Azure DevOps security, cloud AI security, Power Automate and GitHub Copilot.
 
-## Let's Connect
+#### Let's Connect
 
 **[LinkedIn](https://www.linkedin.com/in/james-allen-morta-banday-62a391128/) · [GitHub](https://github.com/jbanday808) · [Email](mailto:jamesbanday1@gmail.com) · [Full portfolio details](PROFILE-DETAILS.md)**
