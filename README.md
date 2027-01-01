@@ -36,6 +36,21 @@ Cybersecurity professional with an **active Top Secret/SCI clearance** and 9+ ye
 - **Pull Shark x3 (Silver):** Reached the 128-merged-pull-request milestone, as shown on my GitHub achievement profile on December 31, 2026 (HST).
 - **Latest merged work:** [PR #5 – Offline alert triage and incident reporting](https://github.com/jbanday808/ai-powered-threat-detection-platform/pull/5). All seven GitHub checks passed; Copilot reported no open review issues.
 
+## 🏆 Hack The Box Academy – Accomplishments
+
+- 🏅 **Top 1%** | **Prodigy** | Level **81**
+- 🎯 **Targets compromised: 710** (authorized lab activity)
+- 📚 **84 completed modules**, **6 completed learning paths**, **1,291 completed sections**
+- 🎉 **[Introduction to Dynamic Analysis with WinDbg – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)** (30/30 exercises, December 30, 2026 HST; +200 HTB points) · [HTB achievement](https://academy.hackthebox.com/achievement/865385/300) · [Completion screenshot](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/screenshots/01_windbg_module_completion.png)
+- 🎉 **[Introduction to Detection Engineering – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)** (29/29 sections; 94/94 exercises; completion screen dated December 29, 2026) · [HTB achievement](https://academy.hackthebox.com/achievement/865385/558) · [Completion screenshot](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/detection-engineering-cheat-sheet/screenshots/12_htb_detection_engineering_completion.png)
+- 🚀 Detection Engineer path / CDEP preparation: **28.8% in progress** on December 30, 2026 HST
+
+[Completed module inventory and learning paths](https://github.com/jbanday808/jbanday808/blob/e71ddedb7815ae175d42500a329a183e0296fbb8/README.md#-hack-the-box-academy--training-accomplishments)
+
+Ranking and target count reflect the December 31, 2026 HTB Academy transcript; Level 81 is confirmed by the latest rank screenshot. Module and section totals reflect December 28–29, 2026 records.
+
+---
+
 ## 🌐 Open-Source Contributions – GitHub Docs
 
 **December 31, 2026 (HST):** Submitted my first contribution to the official [GitHub Docs repository](https://github.com/github/docs), correcting the JavaScript REST API retry example using AI-assisted development.
@@ -65,21 +80,6 @@ Cybersecurity professional with an **active Top Secret/SCI clearance** and 9+ ye
 The current triage engine uses deterministic Python; model-backed enrichment is planned. The lab demonstrates evidence quality and report usability, not production detection accuracy or autonomous incident response.
 
 [Release v0.1.0](https://github.com/jbanday808/ai-powered-threat-detection-platform/releases/tag/v0.1.0) · [Reviewer guide](https://github.com/jbanday808/ai-powered-threat-detection-platform/blob/v0.1.0/docs/tester-guide.md) · [Evaluation matrix](https://github.com/jbanday808/ai-powered-threat-detection-platform/blob/v0.1.0/docs/detection-evaluation-matrix.md) · [Architecture](https://github.com/jbanday808/ai-powered-threat-detection-platform/blob/v0.1.0/img/aiagent/eks-architecture-v3.svg) · [60-second demo](https://github.com/jbanday808/ai-powered-threat-detection-platform/blob/v0.1.0/img/aiagent/eks-reviewer-demo.gif)
-
----
-
-## 🏆 Hack The Box Academy – Accomplishments
-
-- 🏅 **Top 1%** | **Prodigy** | Level **81**
-- 🎯 **Targets compromised: 710** (authorized lab activity)
-- 📚 **84 completed modules**, **6 completed learning paths**, **1,291 completed sections**
-- 🎉 **[Introduction to Dynamic Analysis with WinDbg – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)** (30/30 exercises, December 30, 2026 HST; +200 HTB points) · [HTB achievement](https://academy.hackthebox.com/achievement/865385/300) · [Completion screenshot](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/screenshots/01_windbg_module_completion.png)
-- 🎉 **[Introduction to Detection Engineering – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)** (29/29 sections; 94/94 exercises; completion screen dated December 29, 2026) · [HTB achievement](https://academy.hackthebox.com/achievement/865385/558) · [Completion screenshot](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/detection-engineering-cheat-sheet/screenshots/12_htb_detection_engineering_completion.png)
-- 🚀 Detection Engineer path / CDEP preparation: **28.8% in progress** on December 30, 2026 HST
-
-[Completed module inventory and learning paths](https://github.com/jbanday808/jbanday808/blob/e71ddedb7815ae175d42500a329a183e0296fbb8/README.md#-hack-the-box-academy--training-accomplishments)
-
-Ranking and target count reflect the December 31, 2026 HTB Academy transcript; Level 81 is confirmed by the latest rank screenshot. Module and section totals reflect December 28–29, 2026 records.
 
 ---
 
