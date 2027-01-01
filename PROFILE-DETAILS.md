@@ -159,4 +159,6 @@ Portfolio projects use authorized lab or public-research evidence; no production
 
 ### 🤝 Let's Connect
 
-**[LinkedIn](https://www.linkedin.com/in/james-allen-morta-banday-62a391128/) · [GitHub](https://github.com/jbanday808) · [Email](mailto:jamesbanday1@gmail.com)**
+**[LinkedIn](https://www.linkedin.com/in/james-allen-morta-banday-62a391128/) · [GitHub](https://github.com/jbanday808)**
+
+**Email:** [jamesbanday1@gmail.com](mailto:jamesbanday1@gmail.com) · [Compose in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=jamesbanday1%40gmail.com)
