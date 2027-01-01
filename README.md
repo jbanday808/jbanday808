@@ -9,7 +9,7 @@
 
 **Detection Engineer | Senior SOC Analyst | Threat Hunter | Incident Response Analyst | Cloud Security | Reverse Engineer**
 
-### About Me
+### 👤 About Me
 
 Cybersecurity professional in Hawaii with an **active Top Secret/SCI clearance** and **9+ years of DoD IT experience**, including USINDOPACOM and Fort Shafter support. Experienced in 24/7 SOC operations, threat hunting, incident response, detection engineering and multi-source log analysis.
 
@@ -38,7 +38,7 @@ Cybersecurity professional in Hawaii with an **active Top Secret/SCI clearance**
 
 Portfolio projects use authorized lab or public-research evidence; lab results do not establish a production compromise or deployment.
 
-### Technical Skills
+### 🛠️ Technical Skills
 
 - **Detection & SOC:** Splunk SPL, Microsoft Sentinel KQL, Defender XDR, Elastic, Sysmon, YARA, Sigma, MITRE ATT&CK
 - **Network & DFIR:** Trellix EDR, Cisco FMC, Zeek, Suricata, Wireshark, TheHive, Autopsy, Volatility
@@ -46,12 +46,12 @@ Portfolio projects use authorized lab or public-research evidence; lab results d
 - **Security governance:** IAM, Nessus/ACAS, NIST RMF, DISA STIG, Zero Trust
 - **Malware analysis:** Ghidra, IDA Pro, WinDbg (training), static and dynamic evidence analysis
 
-### Certifications & Applied Skills
+### 🎓 Certifications & Applied Skills
 
 **CompTIA Security+ CE · CEH · CNDA · ITIL 4 Foundation**
 
 Microsoft Applied Skills (6): Defender XDR, Entra, Azure DevOps security, cloud AI security, Power Automate and GitHub Copilot.
 
-### Let's Connect
+### 🤝 Let's Connect
 
 **[LinkedIn](https://www.linkedin.com/in/james-allen-morta-banday-62a391128/) · [GitHub](https://github.com/jbanday808) · [Email](mailto:jamesbanday1@gmail.com) · [Full portfolio details](PROFILE-DETAILS.md)**
