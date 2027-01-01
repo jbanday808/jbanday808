@@ -38,6 +38,7 @@ Cybersecurity professional with an **active Top Secret/SCI clearance** and 9+ ye
 - **11 automated tests** included, including three offline evaluation scenarios (expected maintenance, suspicious activity and incomplete evidence); all three scenario checks passed.
 - **GitHub CI Validation, CodeQL and Security Scanning** passed on both release pull requests.
 - Added a five-minute no-AWS reviewer guide, updated architecture diagram, 60-second alert-to-report demo, contributor documentation and feedback template.
+- Published [Making Kubernetes Threat Detection Easier to Evaluate: No AWS Deployment Required](https://ai.lounge.ai/p/f37f8f1a-1dbc-4b6c-8446-533bf825d761) in AI Lounge's Cybersecurity community to share the release and invite practitioner feedback on alert context, evidence quality and human-reviewed response workflows.
 
 The current triage engine uses deterministic Python; model-backed enrichment is planned. The lab demonstrates evidence quality and report usability, not production detection accuracy or autonomous incident response.
 
