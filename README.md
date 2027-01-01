@@ -29,21 +29,39 @@
 
 # About Me
 
-Cybersecurity professional with an **active Top Secret/SCI clearance** and **9+ years of DoD IT experience**, backed by professional certifications and hands-on cybersecurity projects. Focused on detection engineering, threat hunting, incident response and digital forensics.
+### Active Top Secret/SCI clearance | 9+ years of DoD IT experience
+
+Cybersecurity professional backed by professional certifications and hands-on cybersecurity projects. Focused on detection engineering, threat hunting, incident response and digital forensics.
 
 # 🏅 GitHub Achievements
 
-- **Pull Shark x3 (Silver):** Reached the 128-merged-pull-request milestone, as shown on my GitHub achievement profile on December 31, 2026 (HST).
-- **Latest merged work:** [PR #5 – Offline alert triage and incident reporting](https://github.com/jbanday808/ai-powered-threat-detection-platform/pull/5). All seven GitHub checks passed; Copilot reported no open review issues.
+### Pull Shark x3 (Silver)
+
+Reached the 128-merged-pull-request milestone, as shown on my GitHub achievement profile on December 31, 2026 (HST).
+
+### Latest merged work
+
+[PR #5 – Offline alert triage and incident reporting](https://github.com/jbanday808/ai-powered-threat-detection-platform/pull/5). All seven GitHub checks passed; Copilot reported no open review issues.
 
 # 🏆 Hack The Box Academy – Accomplishments
 
-- 🏅 **Top 1%** | **Prodigy** | Level **81**
-- 🎯 **Targets compromised: 710** (authorized lab activity)
-- 📚 **84 completed modules**, **6 completed learning paths**, **1,291 completed sections**
-- 🎉 **[Introduction to Dynamic Analysis with WinDbg – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)** (30/30 exercises, December 30, 2026 HST; +200 HTB points) · [HTB achievement](https://academy.hackthebox.com/achievement/865385/300) · [Completion screenshot](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/screenshots/01_windbg_module_completion.png)
-- 🎉 **[Introduction to Detection Engineering – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)** (29/29 sections; 94/94 exercises; completion screen dated December 29, 2026) · [HTB achievement](https://academy.hackthebox.com/achievement/865385/558) · [Completion screenshot](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/detection-engineering-cheat-sheet/screenshots/12_htb_detection_engineering_completion.png)
-- 🚀 Detection Engineer path / CDEP preparation: **28.8% in progress** on December 30, 2026 HST
+### 🏅 Top 1% | Prodigy | Level 81
+
+### 🎯 Targets compromised: 710 (authorized lab activity)
+
+### 📚 84 completed modules, 6 completed learning paths, 1,291 completed sections
+
+### 🎉 [Introduction to Dynamic Analysis with WinDbg – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)
+
+(30/30 exercises, December 30, 2026 HST; +200 HTB points) · [HTB achievement](https://academy.hackthebox.com/achievement/865385/300) · [Completion screenshot](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/screenshots/01_windbg_module_completion.png)
+
+### 🎉 [Introduction to Detection Engineering – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)
+
+(29/29 sections; 94/94 exercises; completion screen dated December 29, 2026) · [HTB achievement](https://academy.hackthebox.com/achievement/865385/558) · [Completion screenshot](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/detection-engineering-cheat-sheet/screenshots/12_htb_detection_engineering_completion.png)
+
+### 🚀 Detection Engineer path / CDEP preparation: 28.8% in progress
+
+December 30, 2026 HST
 
 [Completed module inventory and learning paths](https://github.com/jbanday808/jbanday808/blob/e71ddedb7815ae175d42500a329a183e0296fbb8/README.md#-hack-the-box-academy--training-accomplishments)
 
@@ -93,29 +111,65 @@ The current triage engine uses deterministic Python; model-backed enrichment is 
 
 Reviewed **45 alert records across four authorized lab cases** and documented **55 case-management activity records**. Confirmed containment where supported, recorded remediation outcomes and preserved evidence limitations.
 
-| Case | Key findings and outcome |
-|---|---|
-| **[Case ID 2 – WannaCry](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/wannacry/incident-report.md)** | One Medium alert resolved; priority 61/100; Benign Positive – Security Testing. Four evidence entries remained Active; no successful execution confirmed. |
-| **[Case ID 3 – Multiple Threat Families](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-lab-alert-triage/incident-report.md)** | 40 alerts, 69 prevented evidence entries, one verified quarantine; priority 89/100. Closure reported. |
-| **[Case ID 4 – Attack Disruption](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-attack-disruption/incident-report.md)** | Confirmed automatic isolation; two High alerts resolved; priority 59/100. Automatically closed; classification Not Set. |
-| **[Case ID 5 – Suspicious Activity](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-suspicious-endpoint-activity/incident-report.md)** | Two High alerts resolved; priority 48/100; closed as Benign Positive – Security Testing. Trigger and complete recovery unverified. |
+### [Case ID 2 – WannaCry](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/wannacry/incident-report.md)
+
+One Medium alert resolved; priority 61/100; Benign Positive – Security Testing. Four evidence entries remained Active; no successful execution confirmed.
+
+### [Case ID 3 – Multiple Threat Families](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-lab-alert-triage/incident-report.md)
+
+40 alerts, 69 prevented evidence entries, one verified quarantine; priority 89/100. Closure reported.
+
+### [Case ID 4 – Attack Disruption](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-attack-disruption/incident-report.md)
+
+Confirmed automatic isolation; two High alerts resolved; priority 59/100. Automatically closed; classification Not Set.
+
+### [Case ID 5 – Suspicious Activity](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-suspicious-endpoint-activity/incident-report.md)
+
+Two High alerts resolved; priority 48/100; closed as Benign Positive – Security Testing. Trigger and complete recovery unverified.
 
 [Incident Response Portfolio](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/incident-response) · [Microsoft Defender scoring and alert severity](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-lab-alert-triage/incident-report.md#microsoft-defender-incident-scoring-and-severity) · [Attack Disruption explanation](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-attack-disruption/incident-report.md#what-is-attack-disruption)
 
 # 🎯 Featured Projects
 
-| Project | Accomplishment |
-|---|---|
-| **[WinDbg Dynamic Analysis Guide](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)** | Completed HTB Academy module; documented Time Travel Debugging (TTD), memory and process analysis, recorded evidence correlation, and troubleshooting in a 16-section beginner-friendly guide. |
-| **[Detection Engineering Cheat Sheet](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)** | Completed 29/29 HTB Academy sections; alert fine-tuning model, Ghidra reference, Windows telemetry and detection validation. |
-| **[SPL Query Catalog](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/spl-query-catalog.md)** | 35 documented query file links for defensive investigation and telemetry validation. |
-| **[MITRE ATT&CK Threat Hunt Correlation](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation)** | 35 unique techniques across 11 investigations (10 proactive hunts + SOC337), with a highest overlap of four investigations; Python correlation automation and ATT&CK Navigator. |
-| **[Storm-3429 Cloud Identity Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/storm-3429)** | Reviewed 17,023 Microsoft Graph records and 26 IP indicators; zero exact matches; telemetry gaps limited conclusions. |
-| **[AI-Powered Threat Detection Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform)** | Published v0.1.0; 11 release tests, 37 current regression checks, three offline evaluation scenarios, seven passing PR #5 checks, 24 training IR summaries and a no-AWS reviewer guide. |
-| **[AI Threat Hunt Agent](https://github.com/jbanday808/ai-threat-hunt-agent-foundry)** | Microsoft Foundry, Azure AI Search, Sentinel, Defender XDR; 10/10 original validation checks; human review. |
-| **[Splunk Threat Hunting Lab](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting)** | Windows/Linux telemetry and 10 synthetic TraceVector investigations; live validation in progress. |
-| **[Enterprise EKS Security](https://github.com/jbanday808/enterprise-eks-security-platform)** | Kubernetes runtime security, AWS monitoring and Infrastructure as Code. |
-| **[Elastic Security Lab](https://github.com/jbanday808/elastic-security-engineering-rhel10)** | Endpoint and log monitoring with three Kibana dashboards. |
+### [WinDbg Dynamic Analysis Guide](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)
+
+Completed HTB Academy module; documented Time Travel Debugging (TTD), memory and process analysis, recorded evidence correlation, and troubleshooting in a 16-section beginner-friendly guide.
+
+### [Detection Engineering Cheat Sheet](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)
+
+Completed 29/29 HTB Academy sections; alert fine-tuning model, Ghidra reference, Windows telemetry and detection validation.
+
+### [SPL Query Catalog](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/spl-query-catalog.md)
+
+35 documented query file links for defensive investigation and telemetry validation.
+
+### [MITRE ATT&CK Threat Hunt Correlation](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation)
+
+35 unique techniques across 11 investigations (10 proactive hunts + SOC337), with a highest overlap of four investigations; Python correlation automation and ATT&CK Navigator.
+
+### [Storm-3429 Cloud Identity Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/storm-3429)
+
+Reviewed 17,023 Microsoft Graph records and 26 IP indicators; zero exact matches; telemetry gaps limited conclusions.
+
+### [AI-Powered Threat Detection Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform)
+
+Published v0.1.0; 11 release tests, 37 current regression checks, three offline evaluation scenarios, seven passing PR #5 checks, 24 training IR summaries and a no-AWS reviewer guide.
+
+### [AI Threat Hunt Agent](https://github.com/jbanday808/ai-threat-hunt-agent-foundry)
+
+Microsoft Foundry, Azure AI Search, Sentinel, Defender XDR; 10/10 original validation checks; human review.
+
+### [Splunk Threat Hunting Lab](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting)
+
+Windows/Linux telemetry and 10 synthetic TraceVector investigations; live validation in progress.
+
+### [Enterprise EKS Security](https://github.com/jbanday808/enterprise-eks-security-platform)
+
+Kubernetes runtime security, AWS monitoring and Infrastructure as Code.
+
+### [Elastic Security Lab](https://github.com/jbanday808/elastic-security-engineering-rhel10)
+
+Endpoint and log monitoring with three Kibana dashboards.
 
 **[Complete cybersecurity portfolio](https://github.com/jbanday808/apt-threat-hunting-public)** — [Threat Hunting](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt) · [Detection Engineering](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering) · [Digital Forensics](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/digital-forensics) · [Malware Analysis](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/malware) · [WinDbg](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/dynamic-analysis/windbg)
 
@@ -124,30 +178,53 @@ Portfolio projects use authorized lab or public-research evidence; no production
 
 # Technical Skills
 
-| Area | Tools and skills |
-|---|---|
-| **Detection & SOC** | Splunk SPL, Microsoft Defender XDR, Sentinel KQL, Elastic, Sysmon, YARA, Sigma, MITRE ATT&CK |
-| **Network & DFIR** | Trellix EDR, Cisco FMC, Zeek, Suricata, Wireshark, TheHive, Autopsy, Volatility, The Sleuth Kit |
-| **Malware analysis** | Static and recorded dynamic analysis, file identification, behavioral evidence review |
-| **Reverse engineering** | Ghidra, IDA Pro, WinDbg (training), program structure, imports, symbols and decompiler review |
-| **Cloud & automation** | AWS, Azure, Entra ID, Kubernetes, Terraform, Docker, Python, PowerShell, GitHub Actions |
-| **Security governance** | Active Directory, IAM, Nessus/ACAS, NIST RMF, DISA STIG, Zero Trust |
+### Detection & SOC
+
+Splunk SPL, Microsoft Defender XDR, Sentinel KQL, Elastic, Sysmon, YARA, Sigma, MITRE ATT&CK
+
+### Network & DFIR
+
+Trellix EDR, Cisco FMC, Zeek, Suricata, Wireshark, TheHive, Autopsy, Volatility, The Sleuth Kit
+
+### Malware analysis
+
+Static and recorded dynamic analysis, file identification, behavioral evidence review
+
+### Reverse engineering
+
+Ghidra, IDA Pro, WinDbg (training), program structure, imports, symbols and decompiler review
+
+### Cloud & automation
+
+AWS, Azure, Entra ID, Kubernetes, Terraform, Docker, Python, PowerShell, GitHub Actions
+
+### Security governance
+
+Active Directory, IAM, Nessus/ACAS, NIST RMF, DISA STIG, Zero Trust
 
 # Professional Development
 
-- **HTB Academy – Introduction to Dynamic Analysis with WinDbg** | December 30, 2026 (HST) | **8 hours** of professional development; completed 30/30 exercises. Practiced Windows debugging, Time Travel Debugging (TTD), process and memory analysis, and corroborating recorded evidence. [Portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md).
+### HTB Academy – Introduction to Dynamic Analysis with WinDbg
 
-- **HTB Academy – Introduction to Detection Engineering** | December 28, 2026 (HST) | **8 hours** of professional development; completed 29/29 sections and 94/94 exercises. Practiced detection design, Windows telemetry analysis, alert tuning, and validation. [Portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet).
+December 30, 2026 (HST) | **8 hours** of professional development; completed 30/30 exercises. Practiced Windows debugging, Time Travel Debugging (TTD), process and memory analysis, and corroborating recorded evidence. [Portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md).
 
-- **HTB Academy – Process Injection Attacks and Detection (Defensive)** | December 30–31, 2026 (HST) | **16 hours** of professional development (8 hours each day); module in progress. Studied thread and APC injection concepts, Windows telemetry, and detection evidence correlation. [In-progress portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/process-injection-attacks-and-detection).
+### HTB Academy – Introduction to Detection Engineering
 
-**Total documented professional development: 32 hours.**
+December 28, 2026 (HST) | **8 hours** of professional development; completed 29/29 sections and 94/94 exercises. Practiced detection design, Windows telemetry analysis, alert tuning, and validation. [Portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet).
+
+### HTB Academy – Process Injection Attacks and Detection (Defensive)
+
+December 30–31, 2026 (HST) | **16 hours** of professional development (8 hours each day); module in progress. Studied thread and APC injection concepts, Windows telemetry, and detection evidence correlation. [In-progress portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/process-injection-attacks-and-detection).
+
+### Total documented professional development: 32 hours.
 
 # Certifications & Applied Skills
 
-**CompTIA Security+ · CEH · CNDA · ITIL 4 Foundation**
+### CompTIA Security+ · CEH · CNDA · ITIL 4 Foundation
 
-**Microsoft Applied Skills (6):** Defender XDR, Microsoft Entra, Azure DevOps security, cloud AI security, Power Automate and GitHub Copilot.
+### Microsoft Applied Skills (6)
+
+Defender XDR, Microsoft Entra, Azure DevOps security, cloud AI security, Power Automate and GitHub Copilot.
 
 # Currently Building
 
@@ -157,8 +234,8 @@ Portfolio projects use authorized lab or public-research evidence; no production
 
 # Career Focus
 
-**Detection Engineer | Senior SOC Analyst | Threat Hunter | Incident Response Analyst | Cloud Security | Reverse Engineer**
+## Detection Engineer | Senior SOC Analyst | Threat Hunter | Incident Response Analyst | Cloud Security | Reverse Engineer
 
 # Let's Connect
 
-**[LinkedIn](https://www.linkedin.com/in/james-allen-morta-banday-62a391128/) · [GitHub](https://github.com/jbanday808) · [Email](mailto:jamesbanday1@gmail.com)**
+### [LinkedIn](https://www.linkedin.com/in/james-allen-morta-banday-62a391128/) · [GitHub](https://github.com/jbanday808) · [Email](mailto:jamesbanday1@gmail.com)
