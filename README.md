@@ -31,6 +31,11 @@
 
 Cybersecurity professional with an **active Top Secret/SCI clearance** and 9+ years of DoD IT experience, backed by professional certifications and hands-on cybersecurity projects. Focused on detection engineering, threat hunting, incident response and digital forensics.
 
+## 🏅 GitHub Achievements
+
+- **Pull Shark x3 (Silver):** Reached the 128-merged-pull-request milestone, as shown on my GitHub achievement profile on December 31, 2026 (HST).
+- **Latest merged work:** [PR #5 – Offline alert triage and incident reporting](https://github.com/jbanday808/ai-powered-threat-detection-platform/pull/5). All seven GitHub checks passed; Copilot reported no open review issues.
+
 ## 🌐 Open-Source Contributions – GitHub Docs
 
 **December 31, 2026 (HST):** Submitted my first contribution to the official [GitHub Docs repository](https://github.com/github/docs), correcting the JavaScript REST API retry example using AI-assisted development.
@@ -49,7 +54,8 @@ Cybersecurity professional with an **active Top Secret/SCI clearance** and 9+ ye
 
 **Published December 31, 2026 (HST):** Released [v0.1.0 of my AI-Powered EKS Threat Hunting & Cloud Incident Response Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform/releases/tag/v0.1.0), a cybersecurity portfolio lab focused on Kubernetes runtime security, evidence-based alert triage and human-reviewed incident response.
 
-- **11 automated tests** included, including three offline evaluation scenarios (expected maintenance, suspicious activity and incomplete evidence); all three scenario checks passed.
+- **11 automated tests** in v0.1.0, including three offline evaluation scenarios (expected maintenance, suspicious activity and incomplete evidence); all three scenario checks passed.
+- **Latest main-branch validation:** 37 regression checks (34 unittest and three pytest-style checks); [PR #5](https://github.com/jbanday808/ai-powered-threat-detection-platform/pull/5) merged after all seven GitHub checks passed and both follow-up review findings were resolved. Improved literal evidence preservation, timestamp validation, training-label provenance and cross-platform compatibility.
 - **GitHub CI Validation, CodeQL and Security Scanning** passed on both release pull requests.
 - Added a five-minute no-AWS reviewer guide, updated architecture diagram, 60-second alert-to-report demo, contributor documentation and feedback template.
 - **Latest main-branch improvements:** 24 standardized training incident response summaries, six malware case studies, 23 AgentTesla figures reviewed (20 redacted), and plain-language explanations for Terraform, EKS and detection configurations. [Updated portfolio](https://github.com/jbanday808/ai-powered-threat-detection-platform) · [Complete step-by-step reviewer guide](https://github.com/jbanday808/ai-powered-threat-detection-platform/blob/main/docs/portfolio-guide.md).
@@ -77,7 +83,13 @@ Ranking and target count reflect the December 31, 2026 HTB Academy transcript; L
 
 ---
 
-## 🛡️ Latest Incident Response – Microsoft Defender XDR
+## 🛡️ Latest Incident Response – HTB SOC Range
+
+**December 31, 2026 (HST):** Completed [SOC337 – Lazarus/APT38-themed phishing investigation](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/soc337-lazarus-phishing/incident-report.md) with **100% simulator success and a score of 25**. Correlated email, browser and Windows endpoint evidence; verified a malicious archive (17/68 VirusTotal vendors), identified five extracted files, deleted the phishing email and contained the affected endpoint. Classified the alert as a True Positive, with attribution and subsequent compromise unconfirmed. **CAT 7 – Malicious Logic (simulated training label).**
+
+[Full incident report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/soc337-lazarus-phishing/incident-report.md) · [MITRE ATT&CK correlation](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation)
+
+## 🛡️ Incident Response – Microsoft Defender XDR
 
 Reviewed **45 alert records across four authorized lab cases** and documented **55 case-management activity records**. Confirmed containment where supported, recorded remediation outcomes and preserved evidence limitations.
 
@@ -97,9 +109,9 @@ Reviewed **45 alert records across four authorized lab cases** and documented **
 | [WinDbg Dynamic Analysis Guide](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md) | Completed HTB Academy module; documented Time Travel Debugging (TTD), memory and process analysis, recorded evidence correlation, and troubleshooting in a 16-section beginner-friendly guide. |
 | [Detection Engineering Cheat Sheet](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet) | Completed 29/29 HTB Academy sections; alert fine-tuning model, Ghidra reference, Windows telemetry and detection validation. |
 | [SPL Query Catalog](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/spl-query-catalog.md) | 35 documented query file links for defensive investigation and telemetry validation. |
-| [MITRE ATT&CK Threat Hunt Correlation](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation) | 31 mapped techniques across 10 documented hunts; Python correlation automation. |
+| [MITRE ATT&CK Threat Hunt Correlation](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation) | 35 unique techniques across 11 investigations (10 proactive hunts + SOC337), with a highest overlap of four investigations; Python correlation automation and ATT&CK Navigator. |
 | [Storm-3429 Cloud Identity Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/storm-3429) | Reviewed 17,023 Microsoft Graph records and 26 IP indicators; zero exact matches; telemetry gaps limited conclusions. |
-| [AI-Powered Threat Detection Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform) | Published v0.1.0; 11 stable-release tests, three offline evaluation scenarios, five automated workflows, 24 documented training IR summaries and a no-AWS reviewer guide. |
+| [AI-Powered Threat Detection Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform) | Published v0.1.0; 11 release tests, 37 current regression checks, three offline evaluation scenarios, seven passing PR #5 checks, 24 training IR summaries and a no-AWS reviewer guide. |
 | [AI Threat Hunt Agent](https://github.com/jbanday808/ai-threat-hunt-agent-foundry) | Microsoft Foundry, Azure AI Search, Sentinel, Defender XDR; 10/10 original validation checks; human review. |
 | [Splunk Threat Hunting Lab](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting) | Windows/Linux telemetry and 10 synthetic TraceVector investigations; live validation in progress. |
 | [Enterprise EKS Security](https://github.com/jbanday808/enterprise-eks-security-platform) | Kubernetes runtime security, AWS monitoring and Infrastructure as Code. |
