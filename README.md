@@ -25,19 +25,21 @@
 
 </p>
 
-## Proactive Threat Hunting | Digital Forensics & Incident Response (DFIR) | Malware Analysis & Reverse Engineering | Detection Engineering
+## Detection Engineer | Senior SOC Analyst | Threat Hunter | Incident Response Analyst | Cloud Security | Reverse Engineer
 
 ## About Me
 
 Cybersecurity professional with an **active Top Secret/SCI clearance** and 9+ years of DoD IT experience, backed by professional certifications and hands-on cybersecurity projects. Focused on detection engineering, threat hunting, incident response and digital forensics.
 
-## 🚀 Latest Portfolio Accomplishment – EKS Threat Detection Platform v0.1.0
+## 🚀 Latest Portfolio Accomplishment – EKS Threat Detection Platform
 
 **Published December 31, 2026 (HST):** Released [v0.1.0 of my AI-Powered EKS Threat Hunting & Cloud Incident Response Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform/releases/tag/v0.1.0), a cybersecurity portfolio lab focused on Kubernetes runtime security, evidence-based alert triage and human-reviewed incident response.
 
 - **11 automated tests** included, including three offline evaluation scenarios (expected maintenance, suspicious activity and incomplete evidence); all three scenario checks passed.
 - **GitHub CI Validation, CodeQL and Security Scanning** passed on both release pull requests.
 - Added a five-minute no-AWS reviewer guide, updated architecture diagram, 60-second alert-to-report demo, contributor documentation and feedback template.
+- **Latest main-branch improvements:** 24 standardized training incident response summaries, six malware case studies, 23 AgentTesla figures reviewed (20 redacted), and plain-language explanations for Terraform, EKS and detection configurations. [Updated portfolio](https://github.com/jbanday808/ai-powered-threat-detection-platform) · [Complete step-by-step reviewer guide](https://github.com/jbanday808/ai-powered-threat-detection-platform/blob/main/docs/portfolio-guide.md).
+- Documented the Storm-3429 EKS follow-on hunt procedure; the hunt is planned, with no EKS findings yet. [Hunt guide](https://github.com/jbanday808/ai-powered-threat-detection-platform/blob/main/docs/threat-hunts/storm-3429-eks.md).
 - Published [Making Kubernetes Threat Detection Easier to Evaluate: No AWS Deployment Required](https://ai.lounge.ai/p/f37f8f1a-1dbc-4b6c-8446-533bf825d761) in AI Lounge's Cybersecurity community to share the release and invite practitioner feedback on alert context, evidence quality and human-reviewed response workflows.
 
 The current triage engine uses deterministic Python; model-backed enrichment is planned. The lab demonstrates evidence quality and report usability, not production detection accuracy or autonomous incident response.
@@ -83,7 +85,7 @@ Reviewed **45 alert records across four authorized lab cases** and documented **
 | [SPL Query Catalog](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/spl-query-catalog.md) | 35 documented query file links for defensive investigation and telemetry validation. |
 | [MITRE ATT&CK Threat Hunt Correlation](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation) | 31 mapped techniques across 10 documented hunts; Python correlation automation. |
 | [Storm-3429 Cloud Identity Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/storm-3429) | Reviewed 17,023 Microsoft Graph records and 26 IP indicators; zero exact matches; telemetry gaps limited conclusions. |
-| [AI-Powered Threat Detection Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform) | Published v0.1.0; AWS EKS, GuardDuty, Falco, rule-based Python triage, five GitHub Actions workflows, 11 automated tests, three offline evaluation scenarios and a no-AWS reviewer guide. |
+| [AI-Powered Threat Detection Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform) | Published v0.1.0; 11 stable-release tests, three offline evaluation scenarios, five automated workflows, 24 documented training IR summaries and a no-AWS reviewer guide. |
 | [AI Threat Hunt Agent](https://github.com/jbanday808/ai-threat-hunt-agent-foundry) | Microsoft Foundry, Azure AI Search, Sentinel, Defender XDR; 10/10 original validation checks; human review. |
 | [Splunk Threat Hunting Lab](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting) | Windows/Linux telemetry and 10 synthetic TraceVector investigations; live validation in progress. |
 | [Enterprise EKS Security](https://github.com/jbanday808/enterprise-eks-security-platform) | Kubernetes runtime security, AWS monitoring and Infrastructure as Code. |
@@ -125,11 +127,11 @@ CompTIA Security+ · CEH · CNDA · ITIL 4 Foundation
 
 - HTB Academy Detection Engineer path / CDEP preparation; WinDbg module completed and documented.
 - Detection validation, SIEM telemetry verification and incident reporting.
-- AI-assisted security operations with human analyst review. Gathering practitioner feedback on the [v0.1.0 EKS portfolio release](https://github.com/jbanday808/ai-powered-threat-detection-platform/releases/tag/v0.1.0).
+- Rule-based alert triage with human analyst review, planned AI enrichment and the Storm-3429 EKS follow-on training hunt. Gathering practitioner feedback on the [v0.1.0 EKS portfolio release](https://github.com/jbanday808/ai-powered-threat-detection-platform/releases/tag/v0.1.0).
 
 ## Career Focus
 
-Detection Engineer | Senior SOC Analyst | Threat Hunter | Incident Response Analyst | Cloud Security
+Detection Engineer | Senior SOC Analyst | Threat Hunter | Incident Response Analyst | Cloud Security | Reverse Engineer
 
 ## Let's Connect
 
