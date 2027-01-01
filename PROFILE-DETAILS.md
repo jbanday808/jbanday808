@@ -1,4 +1,4 @@
-## James Banday | Detailed Portfolio & Accomplishments
+## 📘 James Banday | Detailed Portfolio & Accomplishments
 
 [Back to the concise GitHub profile](README.md)
 
@@ -29,7 +29,7 @@
 
 **Detection Engineer | Senior SOC Analyst | Threat Hunter | Incident Response Analyst | Cloud Security | Reverse Engineer**
 
-### About Me
+### 👤 About Me
 
 **Active Top Secret/SCI clearance | 9+ years of DoD IT experience**
 
@@ -124,7 +124,7 @@ Reviewed **45 alert records across four authorized lab cases** and documented **
 Portfolio projects use authorized lab or public-research evidence; no production compromise or deployment is claimed by lab results alone.
 
 
-### Technical Skills
+### 🛠️ Technical Skills
 
 - **Detection & SOC:** Splunk SPL, Microsoft Defender XDR, Sentinel KQL, Elastic, Sysmon, YARA, Sigma, MITRE ATT&CK
 - **Network & DFIR:** Trellix EDR, Cisco FMC, Zeek, Suricata, Wireshark, TheHive, Autopsy, Volatility, The Sleuth Kit
@@ -133,7 +133,7 @@ Portfolio projects use authorized lab or public-research evidence; no production
 - **Cloud & automation:** AWS, Azure, Entra ID, Kubernetes, Terraform, Docker, Python, PowerShell, GitHub Actions
 - **Security governance:** Active Directory, IAM, Nessus/ACAS, NIST RMF, DISA STIG, Zero Trust
 
-### Professional Development
+### 📚 Professional Development
 
 - **HTB Academy – Introduction to Dynamic Analysis with WinDbg:** December 30, 2026 (HST) | **8 hours** of professional development; completed 30/30 exercises. Practiced Windows debugging, Time Travel Debugging (TTD), process and memory analysis, and corroborating recorded evidence. [Portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md).
 - **HTB Academy – Introduction to Detection Engineering:** December 28, 2026 (HST) | **8 hours** of professional development; completed 29/29 sections and 94/94 exercises. Practiced detection design, Windows telemetry analysis, alert tuning, and validation. [Portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet).
@@ -141,22 +141,22 @@ Portfolio projects use authorized lab or public-research evidence; no production
 
 **Total documented professional development: 32 hours.**
 
-### Certifications & Applied Skills
+### 🎓 Certifications & Applied Skills
 
 **CompTIA Security+ · CEH · CNDA · ITIL 4 Foundation**
 
 - **Microsoft Applied Skills (6):** Defender XDR, Microsoft Entra, Azure DevOps security, cloud AI security, Power Automate and GitHub Copilot.
 
-### Currently Building
+### 🚧 Currently Building
 
 - HTB Academy Detection Engineer path / CDEP preparation; WinDbg module completed and documented.
 - Detection validation, SIEM telemetry verification and incident reporting.
 - Rule-based alert triage with human analyst review, planned AI enrichment and the Storm-3429 EKS follow-on training hunt. Gathering practitioner feedback on the [v0.1.0 EKS portfolio release](https://github.com/jbanday808/ai-powered-threat-detection-platform/releases/tag/v0.1.0).
 
-### Career Focus
+### 🧭 Career Focus
 
 **Detection Engineer | Senior SOC Analyst | Threat Hunter | Incident Response Analyst | Cloud Security | Reverse Engineer**
 
-### Let's Connect
+### 🤝 Let's Connect
 
 **[LinkedIn](https://www.linkedin.com/in/james-allen-morta-banday-62a391128/) · [GitHub](https://github.com/jbanday808) · [Email](mailto:jamesbanday1@gmail.com)**
