@@ -13,10 +13,6 @@
 
 Cybersecurity professional in Hawaii with an **active Top Secret/SCI clearance** and **9+ years of DoD IT experience**, including USINDOPACOM and Fort Shafter support. Experienced in 24/7 SOC operations, threat hunting, incident response, detection engineering and multi-source log analysis.
 
-- Led **6 SOC analysts** in incident response and cyber defense operations.
-- Assessed **500+ devices** with Nessus/ACAS and coordinated remediation; supported network visibility for **5,000 devices**.
-- Built a hands-on AWS, Azure and Python cybersecurity portfolio focused on defensive techniques, validation and human-reviewed response.
-
 **[Explore my complete cybersecurity portfolio](https://github.com/jbanday808/apt-threat-hunting-public) · [Detailed portfolio and accomplishments](PROFILE-DETAILS.md)**
 
 ### 🏅 GitHub Achievements
