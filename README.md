@@ -31,6 +31,20 @@
 
 Cybersecurity professional with an **active Top Secret/SCI clearance** and 9+ years of DoD IT experience, backed by professional certifications and hands-on cybersecurity projects. Focused on detection engineering, threat hunting, incident response and digital forensics.
 
+## 🚀 Latest Portfolio Accomplishment – EKS Threat Detection Platform v0.1.0
+
+**Published December 31, 2026 (HST):** Released [v0.1.0 of my AI-Powered EKS Threat Hunting & Cloud Incident Response Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform/releases/tag/v0.1.0), a cybersecurity portfolio lab focused on Kubernetes runtime security, evidence-based alert triage and human-reviewed incident response.
+
+- **11 automated tests** included, including three offline evaluation scenarios (expected maintenance, suspicious activity and incomplete evidence); all three scenario checks passed.
+- **GitHub CI Validation, CodeQL and Security Scanning** passed on both release pull requests.
+- Added a five-minute no-AWS reviewer guide, updated architecture diagram, 60-second alert-to-report demo, contributor documentation and feedback template.
+
+The current triage engine uses deterministic Python; model-backed enrichment is planned. The lab demonstrates evidence quality and report usability, not production detection accuracy or autonomous incident response.
+
+[Release v0.1.0](https://github.com/jbanday808/ai-powered-threat-detection-platform/releases/tag/v0.1.0) · [Reviewer guide](https://github.com/jbanday808/ai-powered-threat-detection-platform/blob/v0.1.0/docs/tester-guide.md) · [Evaluation matrix](https://github.com/jbanday808/ai-powered-threat-detection-platform/blob/v0.1.0/docs/detection-evaluation-matrix.md) · [Architecture](https://github.com/jbanday808/ai-powered-threat-detection-platform/blob/v0.1.0/img/aiagent/eks-architecture-v3.svg) · [60-second demo](https://github.com/jbanday808/ai-powered-threat-detection-platform/blob/v0.1.0/img/aiagent/eks-reviewer-demo.gif)
+
+---
+
 ## 🏆 Hack The Box Academy – Accomplishments
 
 - 🏅 **Top 1%** | **Prodigy** | Level **81**
@@ -68,7 +82,7 @@ Reviewed **45 alert records across four authorized lab cases** and documented **
 | [SPL Query Catalog](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/spl-query-catalog.md) | 35 documented query file links for defensive investigation and telemetry validation. |
 | [MITRE ATT&CK Threat Hunt Correlation](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation) | 31 mapped techniques across 10 documented hunts; Python correlation automation. |
 | [Storm-3429 Cloud Identity Hunt](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/storm-3429) | Reviewed 17,023 Microsoft Graph records and 26 IP indicators; zero exact matches; telemetry gaps limited conclusions. |
-| [AI-Powered Threat Detection Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform) | AWS EKS, GuardDuty, Falco, Python triage, five GitHub Actions workflows and three automated tests. |
+| [AI-Powered Threat Detection Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform) | Published v0.1.0; AWS EKS, GuardDuty, Falco, rule-based Python triage, five GitHub Actions workflows, 11 automated tests, three offline evaluation scenarios and a no-AWS reviewer guide. |
 | [AI Threat Hunt Agent](https://github.com/jbanday808/ai-threat-hunt-agent-foundry) | Microsoft Foundry, Azure AI Search, Sentinel, Defender XDR; 10/10 original validation checks; human review. |
 | [Splunk Threat Hunting Lab](https://github.com/jbanday808/rhel-10v2-splunk-threat-hunting) | Windows/Linux telemetry and 10 synthetic TraceVector investigations; live validation in progress. |
 | [Enterprise EKS Security](https://github.com/jbanday808/enterprise-eks-security-platform) | Kubernetes runtime security, AWS monitoring and Infrastructure as Code. |
@@ -110,7 +124,7 @@ CompTIA Security+ · CEH · CNDA · ITIL 4 Foundation
 
 - HTB Academy Detection Engineer path / CDEP preparation; WinDbg module completed and documented.
 - Detection validation, SIEM telemetry verification and incident reporting.
-- AI-assisted security operations with human analyst review.
+- AI-assisted security operations with human analyst review. Gathering practitioner feedback on the [v0.1.0 EKS portfolio release](https://github.com/jbanday808/ai-powered-threat-detection-platform/releases/tag/v0.1.0).
 
 ## Career Focus
 
