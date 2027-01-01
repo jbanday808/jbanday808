@@ -25,15 +25,15 @@
 
 </p>
 
-## Detection Engineer | Senior SOC Analyst | Threat Hunter | Incident Response Analyst | Cloud Security | Reverse Engineer
+**Detection Engineer | Senior SOC Analyst | Threat Hunter | Incident Response Analyst | Cloud Security | Reverse Engineer**
 
-# About Me
+## About Me
 
-### Active Top Secret/SCI clearance | 9+ years of DoD IT experience
+**Active Top Secret/SCI clearance | 9+ years of DoD IT experience**
 
 Cybersecurity professional backed by professional certifications and hands-on cybersecurity projects. Focused on detection engineering, threat hunting, incident response and digital forensics.
 
-# 🏅 GitHub Achievements
+## 🏅 GitHub Achievements
 
 ### Pull Shark x3 (Silver)
 
@@ -43,13 +43,11 @@ Reached the 128-merged-pull-request milestone, as shown on my GitHub achievement
 
 [PR #5 – Offline alert triage and incident reporting](https://github.com/jbanday808/ai-powered-threat-detection-platform/pull/5). All seven GitHub checks passed; Copilot reported no open review issues.
 
-# 🏆 Hack The Box Academy – Accomplishments
+## 🏆 Hack The Box Academy – Accomplishments
 
-### 🏅 Top 1% | Prodigy | Level 81
-
-### 🎯 Targets compromised: 710 (authorized lab activity)
-
-### 📚 84 completed modules, 6 completed learning paths, 1,291 completed sections
+- **🏅 Top 1% | Prodigy | Level 81**
+- **🎯 Targets compromised: 710 (authorized lab activity)**
+- **📚 84 completed modules, 6 completed learning paths, 1,291 completed sections**
 
 ### 🎉 [Introduction to Dynamic Analysis with WinDbg – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)
 
@@ -69,7 +67,7 @@ Ranking and target count reflect the December 31, 2026 HTB Academy transcript; L
 
 ---
 
-# 🌐 Open-Source Contributions – GitHub Docs
+## 🌐 Open-Source Contributions – GitHub Docs
 
 **December 31, 2026 (HST):** Submitted my first contribution to the official [GitHub Docs repository](https://github.com/github/docs), correcting the JavaScript REST API retry example using AI-assisted development.
 
@@ -83,7 +81,7 @@ Ranking and target count reflect the December 31, 2026 HTB Academy transcript; L
 
 ---
 
-# 🚀 Latest Portfolio Accomplishment – EKS Threat Detection Platform
+## 🚀 Latest Portfolio Accomplishment – EKS Threat Detection Platform
 
 **Published December 31, 2026 (HST):** Released [v0.1.0 of my AI-Powered EKS Threat Hunting & Cloud Incident Response Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform/releases/tag/v0.1.0), a cybersecurity portfolio lab focused on Kubernetes runtime security, evidence-based alert triage and human-reviewed incident response.
 
@@ -101,13 +99,13 @@ The current triage engine uses deterministic Python; model-backed enrichment is 
 
 ---
 
-# 🛡️ Latest Incident Response – HTB SOC Range
+## 🛡️ Latest Incident Response – HTB SOC Range
 
 **December 31, 2026 (HST):** Completed [SOC337 – Lazarus/APT38-themed phishing investigation](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/soc337-lazarus-phishing/incident-report.md) with **100% simulator success and a score of 25**. Correlated email, browser and Windows endpoint evidence; verified a malicious archive (17/68 VirusTotal vendors), identified five extracted files, deleted the phishing email and contained the affected endpoint. Classified the alert as a True Positive, with attribution and subsequent compromise unconfirmed. **CAT 7 – Malicious Logic (simulated training label).**
 
 [Full incident report](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/soc337-lazarus-phishing/incident-report.md) · [MITRE ATT&CK correlation](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/threat-hunt/proactive-threat-hunt-correlation)
 
-# 🛡️ Incident Response – Microsoft Defender XDR
+## 🛡️ Incident Response – Microsoft Defender XDR
 
 Reviewed **45 alert records across four authorized lab cases** and documented **55 case-management activity records**. Confirmed containment where supported, recorded remediation outcomes and preserved evidence limitations.
 
@@ -129,7 +127,7 @@ Two High alerts resolved; priority 48/100; closed as Benign Positive – Securit
 
 [Incident Response Portfolio](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/incident-response) · [Microsoft Defender scoring and alert severity](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-lab-alert-triage/incident-report.md#microsoft-defender-incident-scoring-and-severity) · [Attack Disruption explanation](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/incident-response/defender-attack-disruption/incident-report.md#what-is-attack-disruption)
 
-# 🎯 Featured Projects
+## 🎯 Featured Projects
 
 ### [WinDbg Dynamic Analysis Guide](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)
 
@@ -176,7 +174,7 @@ Endpoint and log monitoring with three Kibana dashboards.
 Portfolio projects use authorized lab or public-research evidence; no production compromise or deployment is claimed by lab results alone.
 
 
-# Technical Skills
+## Technical Skills
 
 ### Detection & SOC
 
@@ -202,7 +200,7 @@ AWS, Azure, Entra ID, Kubernetes, Terraform, Docker, Python, PowerShell, GitHub 
 
 Active Directory, IAM, Nessus/ACAS, NIST RMF, DISA STIG, Zero Trust
 
-# Professional Development
+## Professional Development
 
 ### HTB Academy – Introduction to Dynamic Analysis with WinDbg
 
@@ -216,26 +214,26 @@ December 28, 2026 (HST) | **8 hours** of professional development; completed 29/
 
 December 30–31, 2026 (HST) | **16 hours** of professional development (8 hours each day); module in progress. Studied thread and APC injection concepts, Windows telemetry, and detection evidence correlation. [In-progress portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/process-injection-attacks-and-detection).
 
-### Total documented professional development: 32 hours.
+**Total documented professional development: 32 hours.**
 
-# Certifications & Applied Skills
+## Certifications & Applied Skills
 
-### CompTIA Security+ · CEH · CNDA · ITIL 4 Foundation
+**CompTIA Security+ · CEH · CNDA · ITIL 4 Foundation**
 
 ### Microsoft Applied Skills (6)
 
 Defender XDR, Microsoft Entra, Azure DevOps security, cloud AI security, Power Automate and GitHub Copilot.
 
-# Currently Building
+## Currently Building
 
 - HTB Academy Detection Engineer path / CDEP preparation; WinDbg module completed and documented.
 - Detection validation, SIEM telemetry verification and incident reporting.
 - Rule-based alert triage with human analyst review, planned AI enrichment and the Storm-3429 EKS follow-on training hunt. Gathering practitioner feedback on the [v0.1.0 EKS portfolio release](https://github.com/jbanday808/ai-powered-threat-detection-platform/releases/tag/v0.1.0).
 
-# Career Focus
+## Career Focus
 
-## Detection Engineer | Senior SOC Analyst | Threat Hunter | Incident Response Analyst | Cloud Security | Reverse Engineer
+**Detection Engineer | Senior SOC Analyst | Threat Hunter | Incident Response Analyst | Cloud Security | Reverse Engineer**
 
-# Let's Connect
+## Let's Connect
 
-### [LinkedIn](https://www.linkedin.com/in/james-allen-morta-banday-62a391128/) · [GitHub](https://github.com/jbanday808) · [Email](mailto:jamesbanday1@gmail.com)
+**[LinkedIn](https://www.linkedin.com/in/james-allen-morta-banday-62a391128/) · [GitHub](https://github.com/jbanday808) · [Email](mailto:jamesbanday1@gmail.com)**
