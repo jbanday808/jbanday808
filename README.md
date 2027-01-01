@@ -31,6 +31,20 @@
 
 Cybersecurity professional with an **active Top Secret/SCI clearance** and 9+ years of DoD IT experience, backed by professional certifications and hands-on cybersecurity projects. Focused on detection engineering, threat hunting, incident response and digital forensics.
 
+## 🌐 Open-Source Contributions – GitHub Docs
+
+**December 31, 2026 (HST):** Submitted my first contribution to the official [GitHub Docs repository](https://github.com/github/docs), correcting the JavaScript REST API retry example using AI-assisted development.
+
+- Handles HTTP 403 and 429 primary rate-limit responses, waits before retrying, and returns the response or reports the error.
+- **11 offline validation tests passed** using simulated requests and timers; no live API traffic.
+- Addressed and resolved the Copilot review finding.
+
+**Status:** Draft pull request, not merged; GitHub checks and maintainer review pending.
+
+[Issue #47525](https://github.com/github/docs/issues/47525) · [Draft PR #47524](https://github.com/github/docs/pull/47524) · [Validated correction](https://github.com/jbanday808/docs/commit/d81985ae27ef8d43138c59d3e336024c4a59d32a)
+
+---
+
 ## 🚀 Latest Portfolio Accomplishment – EKS Threat Detection Platform
 
 **Published December 31, 2026 (HST):** Released [v0.1.0 of my AI-Powered EKS Threat Hunting & Cloud Incident Response Platform](https://github.com/jbanday808/ai-powered-threat-detection-platform/releases/tag/v0.1.0), a cybersecurity portfolio lab focused on Kubernetes runtime security, evidence-based alert triage and human-reviewed incident response.
