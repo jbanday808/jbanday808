@@ -68,4 +68,6 @@ Microsoft Applied Skills (6): Defender XDR, Entra, Azure DevOps security, cloud 
 
 ### 🤝 Let's Connect
 
-**[LinkedIn](https://www.linkedin.com/in/james-allen-morta-banday-62a391128/) · [GitHub](https://github.com/jbanday808) · [Email](mailto:jamesbanday1@gmail.com) · [Full portfolio details](PROFILE-DETAILS.md)**
+**[LinkedIn](https://www.linkedin.com/in/james-allen-morta-banday-62a391128/) · [GitHub](https://github.com/jbanday808) · [Full portfolio details](PROFILE-DETAILS.md)**
+
+**Email:** [jamesbanday1@gmail.com](mailto:jamesbanday1@gmail.com) · [Compose in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=jamesbanday1%40gmail.com)
