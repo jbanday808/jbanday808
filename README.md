@@ -9,6 +9,7 @@
 ![HTB Academy learning progress](https://img.shields.io/badge/HTB%20Academy-84%20Modules%20%7C%206%20Paths-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
 [![HTB Academy Detection Engineering](https://img.shields.io/badge/HTB%20Academy-Detection%20Engineering%20%7C%2029%2F29-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)
 [![HTB Academy WinDbg](https://img.shields.io/badge/HTB%20Academy-WinDbg%20Completed-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)
+[![HTB Academy Process Injection](https://img.shields.io/badge/HTB%20Academy-Process%20Injection%20%7C%2031%2F31-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/process-injection-attacks-and-detection)
 ![AWS Cloud](https://img.shields.io/badge/Cloud-AWS-orange?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Microsoft Sentinel](https://img.shields.io/badge/Microsoft-Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
@@ -40,7 +41,9 @@ Cybersecurity professional in Hawaii with an **active Top Secret/SCI clearance**
 - **Top 1% | Prodigy | Level 81**; 710 targets compromised in authorized labs.
 - **84 modules | 6 learning paths | 1,291 sections** completed (December 2026 records).
 - [Detection Engineering](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet): 29/29 sections, 94/94 exercises.
-- [Dynamic Analysis with WinDbg](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md): 30/30 exercises. Detection Engineer / CDEP path: **28.8%** in progress as of December 30, 2026.
+- [Dynamic Analysis with WinDbg](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md): 30/30 exercises.
+- [Process Injection Attacks and Detection](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/process-injection-attacks-and-detection): **31/31 sections (100%)**, completed January 1, 2027 HST; practical skills assessment completed. Reviewed 118 process-related events and 301 file-creation records, correlated DNS activity, and documented troubleshooting. [Completion screenshot](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/process-injection-attacks-and-detection/evidence/29_htb_academy_module_completion.png).
+- Detection Engineer / CDEP path: **36%** in progress as of January 01, 2027.
 
 ### 🎯 Featured Projects
 
