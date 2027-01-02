@@ -59,13 +59,15 @@ Ranking and target count reflect the December 31, 2026 HTB Academy transcript; L
 
 **December 31, 2026 (HST):** Submitted my first contribution to the official [GitHub Docs repository](https://github.com/github/docs), correcting the JavaScript REST API retry example using AI-assisted development.
 
-- Handles HTTP 403 and 429 primary rate-limit responses, waits before retrying, and returns the response or reports the error.
+- Corrected asynchronous retry behavior: waits for the primary rate-limit reset, retries once, returns the response, and propagates failures.
+- Handles HTTP 403 and 429 rate-limit responses and validates the reset timestamp.
 - **11 offline validation tests passed** using simulated requests and timers; no live API traffic.
-- Addressed and resolved the Copilot review finding.
+- Resolved the Copilot review finding in commit `d81985a`; the latest review recommends approval with no open issues.
+- **7 applicable GitHub Actions workflows passed**, including tests, linting, changed-content checks and local development.
 
-**Status:** Draft pull request, not merged; GitHub checks and maintainer review pending.
+**Status (January 1, 2027 HST):** Open, ready for review, and mergeable; GitHub maintainer review and merge pending.
 
-[Issue #47525](https://github.com/github/docs/issues/47525) · [Draft PR #47524](https://github.com/github/docs/pull/47524) · [Validated correction](https://github.com/jbanday808/docs/commit/d81985ae27ef8d43138c59d3e336024c4a59d32a)
+[Issue #47525](https://github.com/github/docs/issues/47525) · [PR #47524](https://github.com/github/docs/pull/47524) · [Validated correction](https://github.com/jbanday808/docs/commit/d81985ae27ef8d43138c59d3e336024c4a59d32a) · [Copilot review](https://github.com/github/docs/pull/47524#pullrequestreview-6581172606)
 
 ---
 
