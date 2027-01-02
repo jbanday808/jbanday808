@@ -33,7 +33,7 @@ Cybersecurity professional in Hawaii with an **active Top Secret/SCI clearance**
 
 - **Pull Shark x3 (Silver):** 128 merged pull requests milestone (December 31, 2026 HST).
 - [EKS offline triage and incident reporting, PR #5](https://github.com/jbanday808/ai-powered-threat-detection-platform/pull/5): all seven checks passed and review findings resolved.
-- [GitHub Docs contribution](https://github.com/github/docs/pull/47524): JavaScript API retry example; 11 offline tests passed. Draft PR submitted, not yet merged as last documented.
+- **[GitHub Docs contribution, PR #47524](https://github.com/github/docs/pull/47524):** Fixed asynchronous JavaScript REST API rate-limit retry handling for HTTP 403 and 429; 11 offline tests and 7 applicable CI workflows passed. Copilot review finding resolved; approval recommended. Open and awaiting maintainer review and merge (January 1, 2027 HST).
 
 ### 🏆 Hack The Box Academy – Accomplishments
 
