@@ -13,6 +13,7 @@
 ![HTB Academy learning progress](https://img.shields.io/badge/HTB%20Academy-84%20Modules%20%7C%206%20Paths-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
 [![HTB Academy Detection Engineering](https://img.shields.io/badge/HTB%20Academy-Detection%20Engineering%20%7C%2029%2F29-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)
 [![HTB Academy WinDbg](https://img.shields.io/badge/HTB%20Academy-WinDbg%20Completed-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)
+[![HTB Academy Process Injection](https://img.shields.io/badge/HTB%20Academy-Process%20Injection%20%7C%2031%2F31-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/process-injection-attacks-and-detection)
 ![AWS Cloud](https://img.shields.io/badge/Cloud-AWS-orange?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Microsoft Sentinel](https://img.shields.io/badge/Microsoft-Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
@@ -47,7 +48,8 @@ Cybersecurity professional backed by professional certifications and hands-on cy
 - **📚 84 completed modules, 6 completed learning paths, 1,291 completed sections**
 - **🎉 [Introduction to Dynamic Analysis with WinDbg – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md)** (30/30 exercises, December 30, 2026 HST; +200 HTB points) · [HTB achievement](https://academy.hackthebox.com/achievement/865385/300) · [Completion screenshot](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/screenshots/01_windbg_module_completion.png)
 - **🎉 [Introduction to Detection Engineering – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet)** (29/29 sections; 94/94 exercises; completion screen dated December 29, 2026) · [HTB achievement](https://academy.hackthebox.com/achievement/865385/558) · [Completion screenshot](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/detection-engineering-cheat-sheet/screenshots/12_htb_detection_engineering_completion.png)
-- **🚀 Detection Engineer path / CDEP preparation: 28.8% in progress** on December 30, 2026 HST
+- **🎉 [Process Injection Attacks and Detection – Completed!](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/process-injection-attacks-and-detection)** (31/31 sections, January 1, 2027 HST; +200 HTB reward) · [HTB module](https://academy.hackthebox.com/app/module/266) · [Completion screenshot](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/process-injection-attacks-and-detection/evidence/29_htb_academy_module_completion.png)
+- **🚀 Detection Engineer path / CDEP preparation: 36% in progress** as of January 01, 2027 HST
 
 [Completed module inventory and learning paths](https://github.com/jbanday808/jbanday808/blob/e71ddedb7815ae175d42500a329a183e0296fbb8/README.md#-hack-the-box-academy--training-accomplishments)
 
@@ -139,7 +141,7 @@ Portfolio projects use authorized lab or public-research evidence; no production
 
 - **HTB Academy – Introduction to Dynamic Analysis with WinDbg:** December 30, 2026 (HST) | **8 hours** of professional development; completed 30/30 exercises. Practiced Windows debugging, Time Travel Debugging (TTD), process and memory analysis, and corroborating recorded evidence. [Portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/blob/main/detection-engineering/intro-to-dynamic-analysis-windbg/README.md).
 - **HTB Academy – Introduction to Detection Engineering:** December 28, 2026 (HST) | **8 hours** of professional development; completed 29/29 sections and 94/94 exercises. Practiced detection design, Windows telemetry analysis, alert tuning, and validation. [Portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/detection-engineering-cheat-sheet).
-- **HTB Academy – Process Injection Attacks and Detection (Defensive):** December 30–31, 2026 (HST) | **16 hours** of professional development (8 hours each day); module in progress. Studied thread and APC injection concepts, Windows telemetry, and detection evidence correlation. [In-progress portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/process-injection-attacks-and-detection).
+- **HTB Academy – Process Injection Attacks and Detection (Defensive):** Completed January 1, 2027 (HST), **31/31 sections** | **16 documented hours** of professional development on December 30–31, 2026 (8 hours each day). Correlated 118 process-related records, reviewed 301 file-creation records and DNS activity, validated evidence in an authorized lab, and documented 11 troubleshooting issues and fixes. [Completed portfolio guide](https://github.com/jbanday808/apt-threat-hunting-public/tree/main/detection-engineering/process-injection-attacks-and-detection).
 
 **Total documented professional development: 32 hours.**
 
@@ -151,7 +153,7 @@ Portfolio projects use authorized lab or public-research evidence; no production
 
 ### 🚧 Currently Building
 
-- HTB Academy Detection Engineer path / CDEP preparation; WinDbg module completed and documented.
+- HTB Academy Detection Engineer path / CDEP preparation (36% as of January 1, 2027 HST); WinDbg and Process Injection Attacks and Detection modules completed and documented.
 - Detection validation, SIEM telemetry verification and incident reporting.
 - Rule-based alert triage with human analyst review, planned AI enrichment and the Storm-3429 EKS follow-on training hunt. Gathering practitioner feedback on the [v0.1.0 EKS portfolio release](https://github.com/jbanday808/ai-powered-threat-detection-platform/releases/tag/v0.1.0).
 
